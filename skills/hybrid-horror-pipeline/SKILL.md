@@ -50,10 +50,14 @@ Keep visuals calm, heavy, and atmospheric — **never jittery or restless**:
 
 1. **Author or update `story.json`** following [examples/story.json](./examples/story.json):
    - Define `title`, `handle`, `resolution` (`[1080, 1920]`), `fps` (`24`), and `shots[]` (each with `start`, `end`, `mood`, `subtitles[]` with `role: "narrator" | "dialogue"` and `speaker`).
-2. **Prepare audio track** (ElevenLabs voiceover + SFX, or test procedural horror ambience via [scripts/gen_audio.py](./scripts/gen_audio.py)):
-   ```powershell
-   & "C:\Program Files\Blender Foundation\Blender 5.3\5.3\python\bin\python.exe" .\skills\hybrid-horror-pipeline\scripts\gen_audio.py --work-dir .\work
-   ```
+2. **Prepare voiceover & audio track** (choose one):
+   - **ElevenLabs API (best quality, multi-voice narrator + character dialogue + auto-timing):**
+     Set `$env:ELEVENLABS_API_KEY` and run [scripts/gen_elevenlabs.py](./scripts/gen_elevenlabs.py) (`--list-voices` to find IDs, then `--story` + `--work-dir` to generate `timing_manifest.json` + mixed audio).
+   - **Free Neural Indonesian TTS (`edge-tts` `id-ID-ArdiNeural` + Blitar night ambience + auto-timing):**
+     Install `edge-tts` into `.pydeps` and run [scripts/gen_free_tts.py](./scripts/gen_free_tts.py) (`--story` + `--work-dir`).
+   - **Ambience-only test:** run [scripts/gen_audio.py](./scripts/gen_audio.py).
+
+For a complete 8-shot (~1m20s), 4-location 3D Blender EEVEE reference production, see `projects/kuburan-gantung-blitar/`.
 3. **Generate crisp 2D silhouette & subtitle layers** from `story.json` via [scripts/gen_2d_layers.ps1](./scripts/gen_2d_layers.ps1):
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\skills\hybrid-horror-pipeline\scripts\gen_2d_layers.ps1 -StoryPath .\story.json -OutDir .\work\layers

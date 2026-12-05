@@ -1,0 +1,106 @@
+{
+  "title": "JANGAN SENTUH TANAHNYA",
+  "subtitle_tag": "TAHAYUL KUBURAN GANTUNG · BLITAR",
+  "handle": "@kelirmalam_test",
+  "resolution": [1080, 1920],
+  "fps": 24,
+  "duration_sec": 62,
+  "voices": {
+    "narrator": {
+      "voice_id": "REPLACE_WITH_NARRATOR_VOICE_ID",
+      "model_id": "eleven_multilingual_v2",
+      "stability": 0.58,
+      "similarity_boost": 0.78,
+      "style": 0.35
+    },
+    "mbah": {
+      "voice_id": "REPLACE_WITH_ELDER_VOICE_ID",
+      "model_id": "eleven_multilingual_v2",
+      "stability": 0.45,
+      "similarity_boost": 0.80,
+      "style": 0.50
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "location": "gerbang_cungkup_kabut",
+      "mood": "kelir_amber_moon",
+      "pause_after_sec": 0.6,
+      "visual_note": "Wide shot cungkup makam tua berundak tinggi di balik kabut Jalan Melati, Blitar. Cahaya pelita hangat berkedip lembut di dalam.",
+      "role": "narrator",
+      "speaker": "",
+      "text": "Di Blitar, ada satu makam tua yang kata orang tidak pernah benar-benar menyentuh tanah."
+    },
+    {
+      "id": 2,
+      "location": "jalan_melati_malam",
+      "mood": "kelir_amber_moon",
+      "pause_after_sec": 0.5,
+      "visual_note": "Siluet jalan sepi malam hari, pohon kamboja & bayangan pagar tua. Narasi menjelaskan mitos Ajian Pancasona.",
+      "role": "narrator",
+      "speaker": "",
+      "text": "Orang-orang menyebutnya Kuburan Gantung. Konon, pemiliknya dulu memegang Ajian Pancasona... ilmu lama yang membuat jasad bisa bangkit lagi kalau menyentuh bumi."
+    },
+    {
+      "id": 3,
+      "location": "gerbang_cungkup_kabut",
+      "mood": "kelir_cold_tension",
+      "pause_after_sec": 0.6,
+      "visual_note": "Medium shot siluet penjaga tua (Mbah Darso) memegang lentera di depan gerbang cungkup, menoleh ke arah pemuda.",
+      "role": "dialogue",
+      "speaker": "MBAH DARSO",
+      "text": "Le, kalau lewat sini malam Jumat, jangan sekali-kali lempar kerikil ke dalam... apalagi tanah."
+    },
+    {
+      "id": 4,
+      "location": "dalam_cungkup_gantung",
+      "mood": "kelir_amber_moon",
+      "pause_after_sec": 0.7,
+      "visual_note": "Interior cungkup temaram: pusara tinggi tersangga di atas lantai, kain/pakaian tua menggantung pelan di atasnya, siluet pemuda (Raka) mengintip dari celah pintu.",
+      "role": "narrator",
+      "speaker": "",
+      "text": "Malam itu hujan baru reda. Raka, anak perantau yang penasaran, cuma mau melihat dari celah pintu kayu."
+    },
+    {
+      "id": 5,
+      "location": "bayangan_tanah_retak",
+      "mood": "kelir_cold_tension",
+      "pause_after_sec": 1.1,
+      "visual_note": "Close-up sepatu Raka tergelincir di ambang pintu; segenggam lumpur basah jatuh meluncur masuk tepat ke bawah pusara. HENING 1.1 detik.",
+      "role": "narrator",
+      "speaker": "",
+      "text": "Tapi sandalnya terpeleset di ambang pintu... dan segenggam tanah basah jatuh masuk, tepat di bawah penyangga makam."
+    },
+    {
+      "id": 6,
+      "location": "dalam_cungkup_gantung",
+      "mood": "kelir_cold_tension",
+      "pause_after_sec": 0.8,
+      "visual_note": "Lampu pelita mendadak meredup lalu hampir padam. Kain yang menggantung di atas pusara berhenti bergoyang. Terdengar tarikan napas berat.",
+      "role": "narrator",
+      "speaker": "",
+      "text": "Seketika angin berhenti. Lampu pelita meredup. Dari balik nisan tinggi itu... terdengar suara napas panjang. Pelan sekali."
+    },
+    {
+      "id": 7,
+      "location": "jalan_melati_malam",
+      "mood": "kelir_cold_tension",
+      "pause_after_sec": 0.9,
+      "visual_note": "Raka mundur cepat keluar gerbang ke jalan berkabut, tapi di belakangnya siluet tinggi berpakaian kebesaran berdiri diam di ambang cungkup.",
+      "role": "narrator",
+      "speaker": "",
+      "text": "Raka lari sekuat tenaga tanpa menoleh. Tapi di belakangnya, tidak ada langkah kaki... hanya bau tanah basah yang terus mengikuti."
+    },
+    {
+      "id": 8,
+      "location": "gerbang_cungkup_kabut",
+      "mood": "kelir_amber_moon",
+      "pause_after_sec": 1.2,
+      "visual_note": "Twist ending: Pagi/subuh gelap, Mbah Darso berdiri sendiri melihat pintu cungkup terbuka sedikit, sambil menatap tanah basah di ambang pintu.",
+      "role": "dialogue",
+      "speaker": "MBAH DARSO",
+      "text": "Bukan jasadnya yang digantung, Le... tapi janjinya. Dan malam ini, ada yang baru saja membangunkannya."
+    }
+  ]
+}

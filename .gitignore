@@ -1,10 +1,14 @@
 output/
 audio/
 work/
+**/work/
+.pydeps/
 **/plate_*/
 *.mp4
+*.mp3
 *.wav
 *.jpg
+*.blend
 *.blend1
 __pycache__/
 *.pyc
