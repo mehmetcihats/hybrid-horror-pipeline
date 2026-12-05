@@ -1,0 +1,11 @@
+output/
+audio/
+work/
+**/plate_*/
+*.mp4
+*.wav
+*.jpg
+*.blend1
+__pycache__/
+*.pyc
+.DS_Store

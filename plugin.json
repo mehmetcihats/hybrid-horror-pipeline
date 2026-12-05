@@ -1,0 +1,11 @@
+{
+  "name": "hybrid-horror-pipeline",
+  "displayName": "Hybrid Horror Video Pipeline (Blender + 2D + FFmpeg)",
+  "version": "1.0.0",
+  "description": "Automated vertical 9:16 horror storytelling video pipeline combining fast Blender EEVEE 3D atmospheric stage loops, crisp 2D cutout silhouettes, serif subtitles, and FFmpeg NVENC rendering.",
+  "suggestedPrompts": [
+    "Buatkan video horor 1 menit dari ide cerita ini pakai pipeline Hybrid C",
+    "Render ulang hanya komposit 2D & subtitle tanpa render Blender (--skip-blender)",
+    "Tambahkan lokasi 3D baru ke library plate Blender EEVEE"
+  ]
+}

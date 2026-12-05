@@ -1,0 +1,47 @@
+{
+  "title": "ANGIN DARI LAUT",
+  "handle": "@kelirmalam_test",
+  "resolution": [1080, 1920],
+  "fps": 24,
+  "duration_sec": 10,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.0,
+      "type": "wide_exterior",
+      "mood": "kelir_amber_moon",
+      "camera": {
+        "motion": "static_calm"
+      },
+      "subtitles": [
+        {
+          "start": 0.4,
+          "end": 4.6,
+          "role": "narrator",
+          "speaker": "",
+          "text": "Kata Nene, kalau malam-malam angin datang\ndari laut, tutup semua jendela."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.0,
+      "end": 10.0,
+      "type": "medium_window_reveal",
+      "mood": "kelir_cold_tension",
+      "camera": {
+        "motion": "static_calm"
+      },
+      "subtitles": [
+        {
+          "start": 5.4,
+          "end": 9.6,
+          "role": "dialogue",
+          "speaker": "NENE",
+          "text": "Jangan dibuka... angin itu bukan angin biasa,\ndia datang mencari satu nama."
+        }
+      ]
+    }
+  ]
+}
