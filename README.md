@@ -9,7 +9,7 @@ Pipeline produksi video horor vertikal (**1080×1920, 24 FPS**) yang menggabungk
 
 ### 1. Clone ke Global Plugin Antigravity (otomatis aktif di semua workspace)
 ```powershell
-git clone <URL_REPO_GITHUB_KAMU> "$env:USERPROFILE\.gemini\config\plugins\hybrid-horror-pipeline"
+git clone https://github.com/mehmetcihats/hybrid-horror-pipeline.git "$env:USERPROFILE\.gemini\config\plugins\hybrid-horror-pipeline"
 ```
 Atau kalau sudah clone di folder lain, cukup jalankan:
 ```powershell
