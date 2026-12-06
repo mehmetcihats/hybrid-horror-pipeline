@@ -1,0 +1,106 @@
+{
+  "episode_number": 11,
+  "slug": "ep11_cotswolds_drowned_bell",
+  "region": "Cotswolds",
+  "title": "THE BELL BENEATH THE WATER",
+  "subtitle_tag": "COTSWOLDS FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Cotswold & Midland folklore of submerged parish bells ringing beneath dark waters before misfortune or storm.",
+  "fictional_protagonist": "Sam (lock-keeper tending a lonely canal lock near the Cotswolds)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "In the quiet valleys of the Cotswolds, old lock-keepers still listen closely to the water at night. They say a drowned bell never forgets how to toll."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Local legend tells of an ancient parish bell lost to the river centuries ago. Whenever its muffled chime rises from the riverbed, someone nearby is about to face dark water."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD LOCKMAN",
+      "pause_after_sec": 0.6,
+      "text": "If you hear a church bell when the village clock reads half past the hour, Sam, lock the sluice gate and stay inside till dawn."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "At half past eleven, Sam stepped onto the slick timber bridge to clear a jammed branch from the dark sluice gate."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "From directly beneath the black water rose one deep, unmistakable bronze chime. The ripples spread outward against the current."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Sam leaned down with his torch. Instead of his own reflection, a pale silhouetted figure stood upright beneath the glassy surface, looking straight up at him."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "He dropped the pole and stumbled back off the timber bridge just as the rotten handrail he had been leaning on snapped clean into the black river."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD LOCKMAN",
+      "pause_after_sec": 1.2,
+      "text": "Sometimes the bell isn't cursing you, lad. Sometimes it's the only warning you get before the river takes its due."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 4,
+  "slug": "ep04_essex_borley_nun",
+  "region": "Essex",
+  "title": "THE BRICKED WINDOW OF BORLEY",
+  "subtitle_tag": "ESSEX FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Borley Rectory in Essex, famous as 'the most haunted house in England', and the silent Nun's Walk along the garden.",
+  "fictional_protagonist": "Clara (young caretaker visiting the quiet Essex parish)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "In a sleepy corner of Essex once stood Borley Rectory, a house so feared that even after fire took it, the parish never truly went quiet."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "For decades, villagers spoke of a veiled nun pacing the garden path at dusk, staring toward a dining-room window the rector eventually had bricked up."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "VERGER",
+      "pause_after_sec": 0.6,
+      "text": "Admire the churchyard by daylight, Miss. Come twilight, leave the old garden lane to the one who still walks it."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Clara stayed late sketching the mossy stone wall as twilight turned purple, convinced the old legend was merely Victorian gossip."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "A faint scratching began on the stone right beside her shoulder... like fingernails trying to write a name on cold brick."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Clara turned toward the path. Twenty paces away stood a bowed figure in dark robes, head lowered, gliding over the gravel without making a single sound."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Her sketchbook slipped from her fingers as she hurried through the lychgate. When she dared glance back, the path was empty."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "VERGER",
+      "pause_after_sec": 1.2,
+      "text": "She returned your sketchbook to the porch this morning, Miss. Funny thing... someone wrote 'please help' across every single page."
+    }
+  ]
+}

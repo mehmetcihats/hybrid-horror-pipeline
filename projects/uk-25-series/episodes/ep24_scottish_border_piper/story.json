@@ -1,0 +1,106 @@
+{
+  "episode_number": 24,
+  "slug": "ep24_scottish_border_piper",
+  "region": "Scottish Border",
+  "title": "THE PIPER BENEATH THE COBBLES",
+  "subtitle_tag": "SCOTTISH BORDER FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Borderland folklore of the lost tunnel piper (Edinburgh/Berwick/Border castles) whose pipes still echo faintly below ground.",
+  "fictional_protagonist": "Callum (night watchman walking an old stone border town)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "In the ancient stone towns along the English-Scottish border, people say if you press your ear to the cobbles at midnight, you can still hear bagpipes playing underground."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Centuries ago, a lone piper was sent into a forgotten castle tunnel playing continuously so townsfolk above could map his path. Halfway down the lane, the music simply stopped."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD WATCHMAN",
+      "pause_after_sec": 0.6,
+      "text": "The tunnel entrance was bricked up generations ago, lad. If you hear a faint drone beneath the street, keep walking—never try to follow where it leads."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Doing his two o'clock round in heavy mist, Callum paused by the old market cross as a thin, haunting melody rose right through the wet flagstones."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Curious, he walked ten paces down the narrow alley to trace the sound. Directly beneath his boots, the melody cut off mid-note."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "From a rusted iron grate beside the cellar wall drifted a freezing draught—and behind the bars stood a dark figure silently gripping silent pipes."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Callum backed rapidly up the cobbled hill as a single mournful note swelled behind him, echoing down the empty medieval street."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD WATCHMAN",
+      "pause_after_sec": 1.2,
+      "text": "They sent three men down after that piper three hundred years ago, son. Not one of them ever stepped back into daylight."
+    }
+  ]
+}

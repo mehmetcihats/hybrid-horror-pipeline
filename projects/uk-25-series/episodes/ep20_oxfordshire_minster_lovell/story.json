@@ -1,0 +1,106 @@
+{
+  "episode_number": 20,
+  "slug": "ep20_oxfordshire_minster_lovell",
+  "region": "Oxfordshire",
+  "title": "THE LOCKED VAULT OF MINSTER LOVELL",
+  "subtitle_tag": "OXFORDSHIRE FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Minster Lovell Hall in Oxfordshire: the true legend of Francis, Lord Lovell sealed inside a secret vault discovered centuries later.",
+  "fictional_protagonist": "Edward (heritage night watchman checking the Oxfordshire ruins)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Beside the River Windrush in Oxfordshire stand the quiet ruins of Minster Lovell Hall—famous for a secret cellar room that stayed locked for over two hundred years."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Legend says Lord Lovell fled battle in fourteen eighty-seven and hid in a hidden vault known only to one loyal servant. When the servant died suddenly, the key was lost forever."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "CARETAKER",
+      "pause_after_sec": 0.6,
+      "text": "Check the outer archway, Edward, and leave the cellar stairs alone. If you hear knocking from behind stone, remember there's no room left down there."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Hearing a faint thump while locking the ruin gates, Edward walked down the damp stone steps with his torch, sure a fox had trapped itself below."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Three slow, desperate knocks sounded directly from inside the solid medieval stone wall... followed by the dry rasp of a key turning in a lock that wasn't there."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "The torchlight flickered across a tall seated shadow cast against the opposite wall—a figure hunched over a table, slowly lifting its head toward the stairs."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Edward climbed the steps two at a time and pulled the iron gate shut behind him, the knocking finally ceasing as he reached the river path."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "CARETAKER",
+      "pause_after_sec": 1.2,
+      "text": "When workmen broke open that hidden vault in seventeen oh-eight, Edward, they found a skeleton still sitting at his desk... waiting for a servant who never came back."
+    }
+  ]
+}

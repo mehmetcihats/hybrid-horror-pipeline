@@ -1,0 +1,106 @@
+{
+  "episode_number": 17,
+  "slug": "ep17_shropshire_wild_edric",
+  "region": "Shropshire",
+  "title": "WHEN WILD EDRIC RIDES THE RIDGE",
+  "subtitle_tag": "SHROPSHIRE FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Wild Edric of the Stiperstones in Shropshire: a phantom band of Saxon riders seen across the rocky ridge before dark times.",
+  "fictional_protagonist": "Gavin (gamekeeper patrolling the Stiperstones moor)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Along the jagged quartz ridge of the Stiperstones in Shropshire, country folk still glance toward the skyline whenever storm clouds gather without thunder."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Folklore says the Saxon rebel Wild Edric never truly died, but sleeps beneath the hills—riding out across the misty ridge with his silent warband whenever trouble approaches."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "HEAD KEEPER",
+      "pause_after_sec": 0.6,
+      "text": "If you see torches moving fast along the Devil's Chair at night, Gavin, crouch behind the gorse and let them pass."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Tracking poachers along the rocky ridge after ten o'clock, Gavin spotted faint flickering lights moving silently across the high stones and stepped out to challenge them."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "The heather bent flat as though swept by a heavy cavalry charge—yet the night remained eerily hushed, save for the faint clink of ancient iron."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Through the silver haze passed a tall silhouette in an archaic cloak, pausing atop the ridge to gaze down at Gavin before vanishing into the stone crags."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Gavin lowered his torch and backed slowly off the ridge, his hound refusing to bark until they reached the valley lane."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "HEAD KEEPER",
+      "pause_after_sec": 1.2,
+      "text": "No poachers ride the Stiperstones without leaving tracks, lad. When Wild Edric rides out, it's never for deer."
+    }
+  ]
+}

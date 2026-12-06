@@ -1,0 +1,106 @@
+{
+  "episode_number": 14,
+  "slug": "ep14_cumbria_crier_claife",
+  "region": "Lake District",
+  "title": "THE CRIER OF CLAIFE",
+  "subtitle_tag": "LAKE DISTRICT FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "The Crier of Claife on Lake Windermere, Cumbria: a ghostly voice calling the ferryman across the misty water at night.",
+  "fictional_protagonist": "Ewan (young boatman working late by Lake Windermere)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Along the dark western shore of Lake Windermere, old boatmen know one voice you must never answer across the mist: the Crier of Claife."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Centuries ago, a ferryman answered a desperate shout from the wooded Claife shore on a stormy night. He rowed back empty, pale with terror, and never spoke another word."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD BOATMAN",
+      "pause_after_sec": 0.6,
+      "text": "Once the last ferry ties up, Ewan, ignore any shout from the Claife trees. No living soul waits on that shore in winter fog."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Coiling ropes on the jetty at nine o'clock, Ewan heard a frail, echoing cry drift across the black water: Boat! Please, over here!"
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Thinking a walker had twisted an ankle, Ewan untied the rowing skiff. Halfway across the lake, the oars froze heavy in dead-calm water."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "On the rocky bank stood a ragged hooded figure waving stiffly. The moment Ewan's lantern light touched its face, the shouting turned into a hollow, scraping wail."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Ewan pulled hard on the left oar, spun the skiff round, and rowed blindly back toward the warm lamps of the eastern pier."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD BOATMAN",
+      "pause_after_sec": 1.2,
+      "text": "You turned back in time, lad. Look at the stern seat of your boat... it's soaking wet, as if someone sat right behind you all the way home."
+    }
+  ]
+}

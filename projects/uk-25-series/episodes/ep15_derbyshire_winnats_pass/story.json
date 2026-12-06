@@ -1,0 +1,106 @@
+{
+  "episode_number": 15,
+  "slug": "ep15_derbyshire_winnats_pass",
+  "region": "Peak District",
+  "title": "NEVER WHISTLE IN WINNATS PASS",
+  "subtitle_tag": "PEAK DISTRICT FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Winnats Pass in Derbyshire: the tragic 1758 eloping lovers' ambush & miners' taboo against whistling in the rocky gorge.",
+  "fictional_protagonist": "Pete (lorry driver stalled in the limestone gorge at night)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Cutting between towering limestone cliffs in the Peak District lies Winnats Pass. Old lead miners had one strict rule inside that gorge: keep quiet, and never whistle."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "In seventeen fifty-eight, two young lovers eloping through the pass were ambushed by five miners and hidden in a mine shaft. Folk say the wind through the rocks still echoes their last cries."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD MINER",
+      "pause_after_sec": 0.6,
+      "text": "If your engine coughs in the pass, Pete, stay in your cab. Don't whistle to steady your nerves—the cliffs whistle back."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "When his radiator overheated halfway up the steep pass, Pete stepped out with a torch, whistling a tune to shake off the oppressive silence."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "He stopped whistling to pop the bonnet. Two seconds later, the exact same tune floated back down from a dark mine mouth high in the cliff."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Five dark silhouettes stood motionless along the rocky ledge above him, watching silently in the silver moonlight."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Pete slammed the bonnet shut, leapt into the cab, and coasted backwards down the dark pass until he reached the lights of Castleton."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD MINER",
+      "pause_after_sec": 1.2,
+      "text": "The cliffs remember every tune you throw at them, mate. Just be glad they stayed up on the ledge."
+    }
+  ]
+}

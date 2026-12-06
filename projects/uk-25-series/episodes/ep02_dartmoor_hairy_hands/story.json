@@ -1,0 +1,106 @@
+{
+  "episode_number": 2,
+  "slug": "ep02_dartmoor_hairy_hands",
+  "region": "Devon",
+  "title": "THE HAIRY HANDS OF POSTBRIDGE",
+  "subtitle_tag": "DEVON FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "The Hairy Hands of Dartmoor along the B3212 near Postbridge, seizing drivers' steering wheels and handlebars.",
+  "fictional_protagonist": "Callum (night delivery van driver crossing Dartmoor)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "There is a lonely stretch of road across Dartmoor where drivers keep both wrists locked tight on the wheel... even when the tarmac is completely dry."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Since the nineteen twenties, travellers near Postbridge have spoken of invisible, coarse hands clamping over steering wheels to wrench them toward the ditch."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "INNKEEPER",
+      "pause_after_sec": 0.6,
+      "text": "Don't cross the moor after eleven, mate. If the wheel starts fighting you, never take your hands off... and never open the door."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Callum had one last bread delivery before dawn. Laughing off the pub warnings, he drove straight onto the empty Dartmoor lane in thick mist."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Just past the stone bridge at Postbridge, his cab grew freezing cold. Suddenly the steering wheel jerked sharply left toward the steep embankment."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Callum fought it with all his strength. Across the back of his own knuckles, he felt thick, bristling fingers pressing down over his skin."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "He slammed the brakes and bowed his head, shouting a half-remembered prayer. Instantly the wheel went slack, and the mist parted ahead."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "INNKEEPER",
+      "pause_after_sec": 1.2,
+      "text": "You made it off the moor, son. Now wash your wrists... those dark bruises aren't from your own grip."
+    }
+  ]
+}

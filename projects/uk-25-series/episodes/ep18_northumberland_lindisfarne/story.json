@@ -1,0 +1,106 @@
+{
+  "episode_number": 18,
+  "slug": "ep18_northumberland_lindisfarne",
+  "region": "Northumberland",
+  "title": "THE BELL IN THE CAUSEWAY FOG",
+  "subtitle_tag": "NORTHUMBERLAND FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Lindisfarne (Holy Island) tidal causeway in Northumberland: sudden sea fog & the ghostly monk ringing a warning bell.",
+  "fictional_protagonist": "Colin (delivery driver racing the rising tide on the causeway)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_coastal_cliff",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Twice every day, the North Sea swallows the road to Holy Island in Northumberland. Locals respect the tide tables—because the causeway forgives no one."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Fishermen tell of an ancient monk from the ruined priory who walks the wet tarmac in sea haar, ringing a tiny handbell before the dark tide cuts the road off."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "HARBOURMAN",
+      "pause_after_sec": 0.6,
+      "text": "Safe crossing ends in ten minutes, Colin. Don't chance the causeway once the haar drops, or you'll meet more than seawater."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_coastal_cliff",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Believing he had five minutes to spare, Colin drove onto the flooded causeway as thick white sea fog erased both shorelines."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Dark water lapped across his tyres. Just ahead through the blinding fog came a crisp, rhythmic sound: the clear tinny ring of an old handbell."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_coastal_cliff",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Standing beside the wooden refuge box was a dark hooded figure pointing urgently back toward the mainland. Colin threw the van into reverse at once."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Seconds after his tyres cleared the water onto dry land, a heavy surge swept across the exact dip where his van had stalled."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_coastal_cliff",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "HARBOURMAN",
+      "pause_after_sec": 1.2,
+      "text": "Nobody was out in that refuge box tonight, Colin. Whatever rang that bell on the causeway just bought you the rest of your life."
+    }
+  ]
+}

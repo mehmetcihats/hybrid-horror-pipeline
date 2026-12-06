@@ -1,0 +1,106 @@
+{
+  "episode_number": 16,
+  "slug": "ep16_somerset_glastonbury_tor",
+  "region": "Somerset",
+  "title": "THE PATH THAT SHIFTS ON THE TOR",
+  "subtitle_tag": "SOMERSET FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Glastonbury Tor in Somerset: ancient gateway to Annwn (the Otherworld) and Gwyn ap Nudd's spectral Wild Hunt.",
+  "fictional_protagonist": "Nora (local woman taking an evening walk up the terraced hill)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Rising alone above the Somerset Levels stands Glastonbury Tor, crowned by a roofless tower. Locals say the hill has two paths—one for daylight, and one for the mist."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "In the oldest West Country folklore, the Tor is a hollow doorway to the Otherworld, where the spectral hunter Gwyn ap Nudd leads his silent hounds through winter fog."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD MARGARET",
+      "pause_after_sec": 0.6,
+      "text": "Come down before the mist rings the tower, Nora. If the stone arch looks wider than you remember, don't walk through it."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Caught by sudden autumn fog near the summit, Nora stepped inside the roofless stone tower for shelter from the damp wind."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Far off in the mist, a hunting horn echoed three times... followed by the soft baying of hounds that sounded as if they were running beneath the grass itself."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_black_hound",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Outside the stone archway, a pale mist swirled into the shape of a towering dark hound watching her across the threshold."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Nora kept her eyes fixed on the paved steps and walked steadily downhill without running. Ten minutes later, the Somerset mist lifted behind her."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD MARGARET",
+      "pause_after_sec": 1.2,
+      "text": "You were only inside that tower five minutes, love? Look at the kitchen clock... it's nearly midnight."
+    }
+  ]
+}

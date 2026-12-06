@@ -1,0 +1,53 @@
+{
+  "series_name": "THE LANTERN SHADE — 25 BRITISH FOLKLORE TALES",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "engine": "horror-2 (V2.0 Clean)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "stages_3d": [
+    {
+      "id": "uk_churchyard_gate",
+      "desc": "English stone lychgate, crooked gravestones, iron railings, warm vestry lantern & moonlit fog"
+    },
+    {
+      "id": "uk_moorland_crossroads",
+      "desc": "Desolate Dartmoor/Yorkshire stone crossroads, ancient wayside cross & rolling moor mist"
+    },
+    {
+      "id": "uk_victorian_alley",
+      "desc": "Rain-slick Victorian cobblestone lane, brick terraces & single warm cast-iron gaslamp"
+    },
+    {
+      "id": "uk_coastal_cliff",
+      "desc": "Rugged Cornish/Whitby sea cliff, dark Atlantic surf, distant glowing lighthouse & full moon"
+    },
+    {
+      "id": "uk_old_abbey_nave",
+      "desc": "Ruined Gothic stone abbey/rectory interior with tall arches, cold moonbeams & lone altar candle"
+    },
+    {
+      "id": "uk_woodland_hollow",
+      "desc": "Ancient English oak & yew woodland lane (Epping/Pluckley) receding into thick night fog"
+    },
+    {
+      "id": "uk_stone_bridge_river",
+      "desc": "Arched old English stone bridge over glassy dark moonlit river & distant bank mist"
+    },
+    {
+      "id": "uk_cottage_window",
+      "desc": "Rural English stone cottage exterior with warm glowing mullioned window & slate roof"
+    },
+    {
+      "id": "uk_underground_crypt",
+      "desc": "Dim stone burial vault / Roman cellar beneath an old inn with stone steps & oil lamp"
+    },
+    {
+      "id": "uk_threshold_closeup",
+      "desc": "Low-angle wet cobblestone & heavy oak door threshold with cold moonlight crack"
+    }
+  ]
+}

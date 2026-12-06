@@ -1,0 +1,106 @@
+{
+  "episode_number": 21,
+  "slug": "ep21_lincolnshire_fens_candles",
+  "region": "Lincolnshire",
+  "title": "NEVER WHISTLE AT THE FEN LIGHTS",
+  "subtitle_tag": "LINCOLNSHIRE FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "The Lantern Men / Corpse Candles of the Lincolnshire Fens: pale floating marsh lights drawn straight toward anyone who whistles.",
+  "fictional_protagonist": "Alfie (drainage pump keeper cycling home across the Fens)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Out on the flat, endless ditches of the Lincolnshire Fens, old fenmen still obey one simple warning: if a pale flame floats over the reeds, never whistle."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "They call them the Lantern Men. Unlike harmless marsh gas, fen folklore insists they hate being mocked—and anyone who whistles draws the light rushing straight across the dyke."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD FENMAN",
+      "pause_after_sec": 0.6,
+      "text": "Keep your lips tight on the dyke road, Alfie. If one starts chasing you, lie face down in the grass and hold your breath."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Cycling past the drainage dyke at dusk, Alfie saw a faint blue flame hovering over the reeds and let out one cheeky whistle to test the old tale."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Instantly the pale flame stopped drifting. It shot straight across the black water at impossible speed, humming softly like a swarm of winter flies."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Alfie threw his bike aside and dropped flat into the wet grass as a tall shimmering shadow swept right above his back, freezing the wool of his coat."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "He lay motionless until the humming faded back toward the reeds, then pedalled furiously until the warm farmhouse windows appeared."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD FENMAN",
+      "pause_after_sec": 1.2,
+      "text": "Good job you hit the grass, boy. The Fens have been drained for centuries, yet the old things out there still remember every dyke."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 6,
+  "slug": "ep06_yorkshire_whitby_steps",
+  "region": "North Yorkshire",
+  "title": "THE HUNDRED AND NINETY-NINTH STEP",
+  "subtitle_tag": "NORTH YORKSHIRE FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Whitby Abbey & the 199 Steps in Yorkshire: the Barghest hound and phantom hearse drawn by headless horses.",
+  "fictional_protagonist": "Hannah (baker's daughter walking down from St Mary's churchyard)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_coastal_cliff",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Above the harbour of Whitby stand one hundred and ninety-nine worn stone steps. Everyone counts them going up... very few count them coming down at night."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_coach_phantom",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Yorkshire folklore speaks of the Barghest hound lurking by the abbey ruins, and a silent funeral coach that glides over the cliff cobbles in sea mist."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "GRAN",
+      "pause_after_sec": 0.6,
+      "text": "If you lose count on the steps after dark, love, don't stop to count again. And if you hear wheels on the cliff, step flat against the wall."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Hannah hurried down past the tilted gravestones after closing the tea shop, muttering each step aloud as the North Sea fog swallowed the lantern light."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "She reached one hundred and ninety-nine... yet the harbour cobbles weren't there. Another stone step stretched down into grey fog. Two hundred."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_coastal_cliff",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_coach_phantom",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "From the abbey archway above came the rattle of iron carriage wheels, and a dark shape glided past her through the mist without touching the ground."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Hannah pressed her back hard against the cold stone wall until the rattling died away. When she opened her eyes, the harbour lamps shone right at her feet."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "GRAN",
+      "pause_after_sec": 1.2,
+      "text": "There have only ever been one hundred and ninety-nine steps, lass. The two-hundredth only appears when the abbey wants a visitor to stay."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 7,
+  "slug": "ep07_cornwall_dozmary_pool",
+  "region": "Cornwall",
+  "title": "THE LANTERN ON BODMIN MOOR",
+  "subtitle_tag": "CORNWALL FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Dozmary Pool on Bodmin Moor, Cornwall: Jan Tregeagle's cursed labour & the Will-o'-the-Wisp lights luring folk into the bog.",
+  "fictional_protagonist": "Gareth (shepherd searching for a lost ewe on Bodmin Moor)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "On Bodmin Moor in Cornwall lies a dark stretch of water called Dozmary Pool. When mist covers the bog, never walk toward a lantern bobbing over the reeds."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Cornish folk tell of the wicked steward Jan Tregeagle, doomed to bale the pool with a pierced shell, and pale marsh lights that lure stray shepherds into deep peat."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD PENROSE",
+      "pause_after_sec": 0.6,
+      "text": "A true farmer's lantern stays steady at hip height, boy. If a light drifts over the water and calls you closer, turn your coat inside out and walk away."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Searching for a stray lamb after dusk, Gareth spotted a warm yellow light hovering near the edge of Dozmary Pool and hurried toward it, thinking a neighbour had come to help."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "The ground beneath his boots suddenly gave way into icy black peat. Across the water came a hollow, rhythmic scraping... like a shell dipping endlessly into water."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "The yellow light drifted closer, revealing no farmer behind it—only a tall, drenched silhouette standing motionless atop the dark surface of the pool."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Gareth hauled himself out of the mire, turned his wool jacket inside out as taught, and stumbled back toward the dry stone hedge."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD PENROSE",
+      "pause_after_sec": 1.2,
+      "text": "Your ewe wandered back to the barn an hour ago, Gareth. Whatever called you down to Dozmary Pool tonight wasn't looking for sheep."
+    }
+  ]
+}

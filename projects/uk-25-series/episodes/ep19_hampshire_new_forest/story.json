@@ -1,0 +1,106 @@
+{
+  "episode_number": 19,
+  "slug": "ep19_hampshire_new_forest",
+  "region": "Hampshire",
+  "title": "THE CART BY THE RUFUS STONE",
+  "subtitle_tag": "HAMPSHIRE FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "The New Forest in Hampshire: King William Rufus's fatal hunting arrow (1100) & the phantom charcoal-burner's cart.",
+  "fictional_protagonist": "Toby (forestry worker locking a gate near the Rufus Stone)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Deep in the New Forest stands an iron pillar called the Rufus Stone. Nearly a thousand years ago a king fell there—and some say the forest never forgot."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_coach_phantom",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Old commoners tell of a humble charcoal burner named Purkess who carried the dead king's body away in a creaking wooden cart, still heard rumbling down the glades in August mist."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD VERDERER",
+      "pause_after_sec": 0.6,
+      "text": "When the forest ponies bolt away from the clearing at dusk, Toby, don't stay behind to see what startled them."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Locking the timber gate near dusk, Toby saw three wild forest ponies suddenly scatter into the dark oaks, yet lingered to check his padlock."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Out of the quiet ferns came the dry groan of an ungreased wooden axle... and the smell of cold woodsmoke from a charcoal kiln."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_coach_phantom",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Across the mossy track rolled the dark silhouette of an ancient two-wheeled cart, a bowed driver walking slowly beside it without glancing left or right."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Toby stood frozen behind a thick oak trunk until the creaking faded completely into the valley mist."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD VERDERER",
+      "pause_after_sec": 1.2,
+      "text": "Don't trouble yourself, boy. Purkess only carries one passenger—and he's been driving that same road since the year eleven hundred."
+    }
+  ]
+}

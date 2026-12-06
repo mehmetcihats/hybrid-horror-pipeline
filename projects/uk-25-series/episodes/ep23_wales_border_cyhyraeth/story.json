@@ -1,0 +1,106 @@
+{
+  "episode_number": 23,
+  "slug": "ep23_wales_border_cyhyraeth",
+  "region": "Welsh Border",
+  "title": "NEVER ANSWER THE BORDER VOICE",
+  "subtitle_tag": "WELSH BORDER FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "The Cyhyraeth of the misty Welsh-English borderlands (Offa's Dyke): a disembodied weeping voice heard along country lanes before loss.",
+  "fictional_protagonist": "David (night vet driving along the foggy Shropshire-Wales border)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Along the misty border lanes between England and Wales, older farm families still fall silent if they hear weeping in the hedge when no one is outside."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_stone_bridge_river",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Old border folklore calls it the Cyhyraeth—a bodiless mourning voice that travels down lonely lanes before a passing, warning those who know how to listen."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD FARMER",
+      "pause_after_sec": 0.6,
+      "text": "Drive steadily past the old stone dyke, Doctor. If a woman weeps beside your window in the fog, don't roll the glass down."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Returning from a late lambing call along Offa's Dyke, David slowed his Land Rover when a heartbroken sobbing drifted right beside his passenger door."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "He wound the window down two inches to ask if anyone was hurt. The weeping vanished instantly—and an icy breath fogged the inside of his windscreen."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Out on the wet verge stood a faint bowed shadow draped in dark wool, pointing steadily back toward the farmhouse he had just left."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Something urged David to turn the car straight back around. Reaching the farm gate, he found the old farmer had collapsed on the porch steps, just in time to save him."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD FARMER",
+      "pause_after_sec": 1.2,
+      "text": "Folks fear the border voice, Doctor... yet tonight, it seems it cried out just early enough to bring you back."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 25,
+  "slug": "ep25_england_st_marks_eve",
+  "region": "Rural England",
+  "title": "THE PORCH ON ST MARK'S EVE",
+  "subtitle_tag": "RURAL ENGLAND FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Traditional English folklore of watching in the parish church porch on St Mark's Eve (24 April) to see the silent procession of those who will pass that year.",
+  "fictional_protagonist": "Thomas (young parish sexton keeping the forbidden midnight watch)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Across old rural England, there was one night every April when nobody dared linger inside a churchyard porch: St Mark's Eve."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Old parish folklore warned that anyone who keeps silent watch in the porch at midnight will see the ghostly likeness of every villager doomed to pass that year walk quietly through the church door."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD VICAR",
+      "pause_after_sec": 0.6,
+      "text": "Lock the lychgate before eleven, Thomas. Man was never meant to know whose names stand on the parish ledger before their time."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Half out of disbelief and half out of dread, Thomas stayed seated on the cold stone bench inside the dark church porch as the tower clock began to strike twelve."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "On the twelfth chime, the iron gate swung silently open. One by one, pale soundless figures filed up the gravel path without casting a shadow."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Thomas held his breath as four familiar neighbours passed right through the locked oak door. Then came a fifth silhouette—wearing his own woollen coat, carrying his own brass keys."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "The fifth figure paused right at the porch steps, turned slowly to look straight into Thomas's eyes... and then stepped quietly inside the dark church."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD VICAR",
+      "pause_after_sec": 1.2,
+      "text": "Never keep watch on St Mark's Eve, lad. Because the cruelest secret of the porch isn't seeing your neighbours... it's seeing yourself walk in."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 22,
+  "slug": "ep22_wiltshire_uncounted_stones",
+  "region": "Wiltshire",
+  "title": "THE STONES THAT CANNOT BE COUNTED",
+  "subtitle_tag": "WILTSHIRE FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Wiltshire ancient stone circle superstition: no mortal can count the standing stones twice and reach the same total.",
+  "fictional_protagonist": "Rachel (night surveyor crossing misty Salisbury Plain)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Across the misty downs of Wiltshire stand ancient stone circles older than memory. And every one carries the same quiet warning: never try to count them after dusk."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Country folklore tells of a baker who laid a loaf on every stone to count them—yet still came up short. They say a circle only agrees on its number when something extra is standing inside."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "SHEPHERDESS",
+      "pause_after_sec": 0.6,
+      "text": "Walk past the stones with respect, Rachel. Count them once by daylight if you must, never twice in the dark."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Waiting for her survey pickup in the evening fog, Rachel shone her torch around the ring and counted aloud: seventeen grey stones."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Baffled, she swept the beam back around the exact same ring. Sixteen... seventeen... eighteen."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Her light lingered on the eighteenth silhouette. It was narrower than the others, darker than limestone—and as the mist shifted, it stepped quietly out of the ring."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Rachel switched off her torch and walked rapidly down to the main road just as her colleague's headlights broke through the fog."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "SHEPHERDESS",
+      "pause_after_sec": 1.2,
+      "text": "There have only ever been seventeen stones in that pasture, love. The eighteenth only stands there when it's waiting to be noticed."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 12,
+  "slug": "ep12_sussex_chanctonbury",
+  "region": "Sussex",
+  "title": "SEVEN TIMES AROUND THE RING",
+  "subtitle_tag": "SUSSEX FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Chanctonbury Ring on the South Downs in Sussex: walking widdershins seven times around the beech trees summons an ancient figure.",
+  "fictional_protagonist": "Jack (farmhand dared by friends on the South Downs)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "High on the Sussex Downs stands a dark crown of ancient beech trees called Chanctonbury Ring. Every child in the valley knows the dare—and why you never finish it."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Built over an Iron Age hillfort and Roman temple, folklore warns that walking backwards seven times round the ring at midnight summons an ancient shadow offering a bowl of soup... at a terrible price."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "SHEPHERD",
+      "pause_after_sec": 0.6,
+      "text": "Five turns is foolishness, Jack. Six is tempting fate. Never make the seventh turn under those beeches."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Egged on after closing time at the village inn, Jack climbed the chalk ridge alone and began walking widdershins around the dark ring of trees."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "On his sixth lap, the distant glow of the coastal towns disappeared behind sudden fog. On the seventh step, a twig snapped right inside the centre of the ring."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Standing between two ancient beech trunks was a gaunt cloaked figure holding out a dark wooden bowl, whispering: You called seven times."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Jack bolted headlong down the chalk hillside without glancing back once, his chest burning all the way to the valley lane."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "SHEPHERD",
+      "pause_after_sec": 1.2,
+      "text": "You left the ring without taking his offer, lad... yet smell your coat. That cold smell of burnt herbs follows folk who finish the seventh turn."
+    }
+  ]
+}

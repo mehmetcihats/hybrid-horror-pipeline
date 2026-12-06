@@ -1,0 +1,106 @@
+{
+  "episode_number": 1,
+  "slug": "ep01_norfolk_black_shuck",
+  "region": "Norfolk",
+  "title": "NEVER LOOK AT BLACK SHUCK",
+  "subtitle_tag": "NORFOLK FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Black Shuck, the spectral black hound of Norfolk & Suffolk marshes; meeting its eyes foretells death within a year.",
+  "fictional_protagonist": "Arthur (rural postman cycling home through coastal fog)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "In the coastal lanes of Norfolk, old villagers still whisper one rule when the sea fog rolls in: if you hear heavy paws behind you, never turn round."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_black_hound",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "For four hundred years they have called it Black Shuck. A hound the size of a calf, with eyes like dying embers, said to roam the parish churchyards."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD TOM",
+      "pause_after_sec": 0.6,
+      "text": "Keep your eyes on the gravel, lad. Meet that beast's gaze, and the churchyard claims your name before the year is out."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Arthur was only a village postman finishing a late round in November. When a slow panting sounded beside his bicycle, he thought it was a stray farm dog."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "His chain snapped right beside the church gate. The air turned bitter cold, and the gravel crunched with paws far too heavy for any hound."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_black_hound",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Arthur froze with his eyes shut tight. Something wet and icy brushed past his coat, pausing by his shoulder to draw one ragged breath."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "He walked all the way back to the village without lifting his chin once. Behind him, there were no paw prints in the mud... only scorched grass."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD TOM",
+      "pause_after_sec": 1.2,
+      "text": "You kept your head down, Arthur. Good. Just don't look at the brass knocker on your own front door tonight."
+    }
+  ]
+}

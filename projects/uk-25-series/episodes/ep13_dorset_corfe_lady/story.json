@@ -1,0 +1,106 @@
+{
+  "episode_number": 13,
+  "slug": "ep13_dorset_corfe_lady",
+  "region": "Dorset",
+  "title": "THE WHITE LADY OF CORFE",
+  "subtitle_tag": "DORSET FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Corfe Castle in Dorset: the headless White Lady betrayed during the Civil War, walking the shattered ramparts in fog.",
+  "fictional_protagonist": "Ben (stone-mason repairing a wall near Corfe Castle)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Above the Purbeck hills of Dorset rise the jagged ruins of Corfe Castle. By day it draws tourists; after sunset, the locals lock their garden gates."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Betrayed from within during the Civil War, the ruined walls are said to keep the restless silhouette of a White Lady who still paces the broken ramparts searching for the traitor."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD MASON",
+      "pause_after_sec": 0.6,
+      "text": "Pack your chisel before the church bell strikes six, Ben. She doesn't like strangers hammering on her walls after dark."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Ben stayed an extra twenty minutes by torchlight to finish pointing a loose stone near the lower gatehouse."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "A bitter draught swept down from the ruined keep. Somewhere above his head, silk rustled gently against wet limestone."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "His beam caught a pale silhouette standing atop the broken archway—no rope, no path to climb up there—slowly turning her collar toward him."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Ben left his trowel on the wall and hurried down the steep green hill into the warm lights of the village square."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD MASON",
+      "pause_after_sec": 1.2,
+      "text": "Don't bother going up for your trowel tonight, lad. The stone you mortared is already lying clean on the grass outside the gate."
+    }
+  ]
+}

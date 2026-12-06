@@ -1,0 +1,106 @@
+{
+  "episode_number": 9,
+  "slug": "ep09_essex_epping_coach",
+  "region": "Essex",
+  "title": "THE COACH WITHOUT HORSES",
+  "subtitle_tag": "ESSEX FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Epping Forest & Hangman's Hill in Essex: Dick Turpin's ghost and the silent phantom stagecoach on the forest road.",
+  "fictional_protagonist": "Martin (mechanic driving back through Epping Forest)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Deep inside Epping Forest runs a shadowed dip called Hangman's Hill. Drivers say if you stop in neutral, your car rolls uphill... and you aren't alone in the trees."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_coach_phantom",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "This ancient royal forest once hid notorious highwaymen like Dick Turpin. Old foresters still tell of a black stagecoach thundering down the lane without a single horse in front."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "GARAGE BOSS",
+      "pause_after_sec": 0.6,
+      "text": "Take the main road around the forest tonight, Martin. If you hear hooves where there's no road, pull straight into the verge and kill your headlights."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Running late, Martin took the dark forest shortcut through the overhanging hornbeams, smiling at the old pub stories."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "His radio dissolved into harsh static. Through the closed window came the unmistakable rhythm of galloping hooves... coming straight down the centre of the tarmac."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_coach_phantom",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Martin cut his headlights just in time. Gliding effortlessly past his bonnet was a pitch-black carriage, its glass doors dark, pulled by nothing at all."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "A gust of icy air rocked his van sideways. When he switched the lights back on, only dead autumn leaves swirled across the empty road."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "GARAGE BOSS",
+      "pause_after_sec": 1.2,
+      "text": "Look at your wing mirror, Martin. That fresh muddy wheel rut goes straight up the glass... six feet off the tarmac."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 8,
+  "slug": "ep08_london_highgate_lane",
+  "region": "North London",
+  "title": "BEHIND THE GATES OF SWAINS LANE",
+  "subtitle_tag": "NORTH LONDON FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Highgate Cemetery & Swains Lane in North London: the towering dark figure with hypnotic eyes seen behind the iron gates.",
+  "fictional_protagonist": "Daniel (night shift nurse walking past Highgate)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Even in modern London, there is a narrow hill beside Highgate Cemetery called Swains Lane where night workers still cross to the far pavement."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Since the late nineteen sixties, dozens have described the same sight behind the towering iron gates: a seven-foot figure in a dark Victorian coat, watching in total silence."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "CABBY",
+      "pause_after_sec": 0.6,
+      "text": "Don't look through the railings by the north gate, mate. Folk say once it locks eyes on you, your legs forget how to walk."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Walking home from the hospital at one in the morning, Daniel paused by the wrought-iron gates to tie his bootlace under the dim streetlamp."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Every distant rumble of London traffic vanished at once. A metallic click echoed from the rusted iron latch just above his head."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Daniel looked up. Pressed right against the inside of the locked railings stood an impossibly tall dark silhouette, two pale eyes fixed directly on him."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "His chest locked with sudden dread, yet he forced his eyes down to the pavement and bolted down the hill without looking back."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_churchyard_gate",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "CABBY",
+      "pause_after_sec": 1.2,
+      "text": "Strange thing about those gates, mate... the council chained them shut from the outside hours before you walked past."
+    }
+  ]
+}

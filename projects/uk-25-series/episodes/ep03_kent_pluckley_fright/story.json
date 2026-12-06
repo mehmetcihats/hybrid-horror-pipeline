@@ -1,0 +1,106 @@
+{
+  "episode_number": 3,
+  "slug": "ep03_kent_pluckley_fright",
+  "region": "Kent",
+  "title": "TWELVE STEPS AT FRIGHT CORNER",
+  "subtitle_tag": "KENT FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Pluckley in Kent, renowned as England's most haunted village: Fright Corner, the Screaming Woods, and the oak highwayman.",
+  "fictional_protagonist": "Liam (night security guard walking home past Fright Corner)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "In Kent lies a quiet village called Pluckley, where locals still avoid a certain crossroads after dark. They call it Fright Corner."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_hooded_monk",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Centuries ago, a highwayman was cornered and pinned to a hollow oak right at that bend. Nearby, the Dering Woods earned another name: the Screaming Woods."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "MRS BELL",
+      "pause_after_sec": 0.6,
+      "text": "Take the long lane past the pub, Liam. Pass that old oak at midnight and you'll hear boots pacing out twelve steps."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Tired after a double shift, Liam cut straight past Fright Corner with his collar turned up against the drizzle."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "Beneath the hollow oak, the rain seemed to stop. From the tree line came a low, drawn-out cry... followed by heavy boots stepping onto the lane."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "A tall figure in a wide-brimmed hat stepped cleanly out of the bark itself, raising a long rusted blade into the moonlight."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Liam sprinted until the village streetlamps came into sight. When he looked back, the crossroads lay empty beneath the silent oak."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "MRS BELL",
+      "pause_after_sec": 1.2,
+      "text": "Count yourself lucky he only showed himself, lad. The ones who step into the woods to follow the voice rarely find the lane back."
+    }
+  ]
+}

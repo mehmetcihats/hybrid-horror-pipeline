@@ -1,0 +1,181 @@
+{
+  "series": "THE LANTERN SHADE — 25 BRITISH FOLKLORE TALES",
+  "count": 25,
+  "episodes": [
+    {
+      "episode_number": 1,
+      "slug": "ep01_norfolk_black_shuck",
+      "region": "Norfolk",
+      "title": "NEVER LOOK AT BLACK SHUCK",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep01_norfolk_black_shuck\\story.json"
+    },
+    {
+      "episode_number": 2,
+      "slug": "ep02_dartmoor_hairy_hands",
+      "region": "Devon",
+      "title": "THE HAIRY HANDS OF POSTBRIDGE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep02_dartmoor_hairy_hands\\story.json"
+    },
+    {
+      "episode_number": 3,
+      "slug": "ep03_kent_pluckley_fright",
+      "region": "Kent",
+      "title": "TWELVE STEPS AT FRIGHT CORNER",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep03_kent_pluckley_fright\\story.json"
+    },
+    {
+      "episode_number": 4,
+      "slug": "ep04_essex_borley_nun",
+      "region": "Essex",
+      "title": "THE BRICKED WINDOW OF BORLEY",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep04_essex_borley_nun\\story.json"
+    },
+    {
+      "episode_number": 5,
+      "slug": "ep05_lancashire_pendle_hill",
+      "region": "Lancashire",
+      "title": "DON'T SPEAK NAMES ON PENDLE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep05_lancashire_pendle_hill\\story.json"
+    },
+    {
+      "episode_number": 6,
+      "slug": "ep06_yorkshire_whitby_steps",
+      "region": "North Yorkshire",
+      "title": "THE HUNDRED AND NINETY-NINTH STEP",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep06_yorkshire_whitby_steps\\story.json"
+    },
+    {
+      "episode_number": 7,
+      "slug": "ep07_cornwall_dozmary_pool",
+      "region": "Cornwall",
+      "title": "THE LANTERN ON BODMIN MOOR",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep07_cornwall_dozmary_pool\\story.json"
+    },
+    {
+      "episode_number": 8,
+      "slug": "ep08_london_highgate_lane",
+      "region": "North London",
+      "title": "BEHIND THE GATES OF SWAINS LANE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep08_london_highgate_lane\\story.json"
+    },
+    {
+      "episode_number": 9,
+      "slug": "ep09_essex_epping_coach",
+      "region": "Essex",
+      "title": "THE COACH WITHOUT HORSES",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep09_essex_epping_coach\\story.json"
+    },
+    {
+      "episode_number": 10,
+      "slug": "ep10_york_roman_cellar",
+      "region": "York",
+      "title": "KNEE-DEEP THROUGH THE CELLAR FLOOR",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep10_york_roman_cellar\\story.json"
+    },
+    {
+      "episode_number": 11,
+      "slug": "ep11_cotswolds_drowned_bell",
+      "region": "Cotswolds",
+      "title": "THE BELL BENEATH THE WATER",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep11_cotswolds_drowned_bell\\story.json"
+    },
+    {
+      "episode_number": 12,
+      "slug": "ep12_sussex_chanctonbury",
+      "region": "Sussex",
+      "title": "SEVEN TIMES AROUND THE RING",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep12_sussex_chanctonbury\\story.json"
+    },
+    {
+      "episode_number": 13,
+      "slug": "ep13_dorset_corfe_lady",
+      "region": "Dorset",
+      "title": "THE WHITE LADY OF CORFE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep13_dorset_corfe_lady\\story.json"
+    },
+    {
+      "episode_number": 14,
+      "slug": "ep14_cumbria_crier_claife",
+      "region": "Lake District",
+      "title": "THE CRIER OF CLAIFE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep14_cumbria_crier_claife\\story.json"
+    },
+    {
+      "episode_number": 15,
+      "slug": "ep15_derbyshire_winnats_pass",
+      "region": "Peak District",
+      "title": "NEVER WHISTLE IN WINNATS PASS",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep15_derbyshire_winnats_pass\\story.json"
+    },
+    {
+      "episode_number": 16,
+      "slug": "ep16_somerset_glastonbury_tor",
+      "region": "Somerset",
+      "title": "THE PATH THAT SHIFTS ON THE TOR",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep16_somerset_glastonbury_tor\\story.json"
+    },
+    {
+      "episode_number": 17,
+      "slug": "ep17_shropshire_wild_edric",
+      "region": "Shropshire",
+      "title": "WHEN WILD EDRIC RIDES THE RIDGE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep17_shropshire_wild_edric\\story.json"
+    },
+    {
+      "episode_number": 18,
+      "slug": "ep18_northumberland_lindisfarne",
+      "region": "Northumberland",
+      "title": "THE BELL IN THE CAUSEWAY FOG",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep18_northumberland_lindisfarne\\story.json"
+    },
+    {
+      "episode_number": 19,
+      "slug": "ep19_hampshire_new_forest",
+      "region": "Hampshire",
+      "title": "THE CART BY THE RUFUS STONE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep19_hampshire_new_forest\\story.json"
+    },
+    {
+      "episode_number": 20,
+      "slug": "ep20_oxfordshire_minster_lovell",
+      "region": "Oxfordshire",
+      "title": "THE LOCKED VAULT OF MINSTER LOVELL",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep20_oxfordshire_minster_lovell\\story.json"
+    },
+    {
+      "episode_number": 21,
+      "slug": "ep21_lincolnshire_fens_candles",
+      "region": "Lincolnshire",
+      "title": "NEVER WHISTLE AT THE FEN LIGHTS",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep21_lincolnshire_fens_candles\\story.json"
+    },
+    {
+      "episode_number": 22,
+      "slug": "ep22_wiltshire_uncounted_stones",
+      "region": "Wiltshire",
+      "title": "THE STONES THAT CANNOT BE COUNTED",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep22_wiltshire_uncounted_stones\\story.json"
+    },
+    {
+      "episode_number": 23,
+      "slug": "ep23_wales_border_cyhyraeth",
+      "region": "Welsh Border",
+      "title": "NEVER ANSWER THE BORDER VOICE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep23_wales_border_cyhyraeth\\story.json"
+    },
+    {
+      "episode_number": 24,
+      "slug": "ep24_scottish_border_piper",
+      "region": "Scottish Border",
+      "title": "THE PIPER BENEATH THE COBBLES",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep24_scottish_border_piper\\story.json"
+    },
+    {
+      "episode_number": 25,
+      "slug": "ep25_england_st_marks_eve",
+      "region": "Rural England",
+      "title": "THE PORCH ON ST MARK'S EVE",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\uk-25-series\\episodes\\ep25_england_st_marks_eve\\story.json"
+    }
+  ]
+}

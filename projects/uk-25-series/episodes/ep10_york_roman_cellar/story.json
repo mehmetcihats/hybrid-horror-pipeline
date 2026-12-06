@@ -1,0 +1,106 @@
+{
+  "episode_number": 10,
+  "slug": "ep10_york_roman_cellar",
+  "region": "York",
+  "title": "KNEE-DEEP THROUGH THE CELLAR FLOOR",
+  "subtitle_tag": "YORK FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "The Treasurer's House in York: the famous 1953 sighting of Roman legionnaires marching knee-deep along the buried Roman road.",
+  "fictional_protagonist": "Harry (young apprentice plumber working late in a York cellar)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_yew_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Beneath the cobbled streets of York lies another city—built by Roman soldiers two thousand years ago. And sometimes, they still march along it."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "In nineteen fifty-three, a young apprentice fixing pipes in the Treasurer's House cellar heard a horn blast... before watching Roman soldiers step straight out of solid brick."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD FOREMAN",
+      "pause_after_sec": 0.6,
+      "text": "Finish those cellar pipes before dusk, Harry. If you hear a brass horn down there, drop your spanner and climb the stairs."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Wanting to impress his foreman, Harry stayed ten minutes past sunset tightening a stubborn valve in the damp stone basement."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "His inspection lamp dimmed to a sickly orange. From behind the solid stone wall came a dull metallic clatter... and one low, distant trumpet note."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_tall_shade",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Through the brickwork stepped a line of weary shadowed figures wearing plumed helmets. Terrifyingly, they were cut off at the knees—walking on an older road buried beneath the floor."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_victorian_alley",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Harry pressed himself flat into the corner until the last silent silhouette vanished through the opposite wall, then scrambled up into the cold York night."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_underground_crypt",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "OLD FOREMAN",
+      "pause_after_sec": 1.2,
+      "text": "They dug beneath that cellar years later, lad. Found the real Roman road... lying exactly eighteen inches below the flagstones."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "episode_number": 5,
+  "slug": "ep05_lancashire_pendle_hill",
+  "region": "Lancashire",
+  "title": "DON'T SPEAK NAMES ON PENDLE",
+  "subtitle_tag": "LANCASHIRE FOLKLORE · ENGLAND",
+  "brand_name": "THE LANTERN SHADE",
+  "handle": "@lanternshade",
+  "real_folklore_basis": "Pendle Hill in Lancashire, tied to the 1612 Pendle witch trials & local taboo against mocking the hill after dusk.",
+  "fictional_protagonist": "Owen (young hiker lingering near the summit at dusk)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_oak_frame",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "text": "Rising dark above Lancashire stands Pendle Hill. Locals climb it cheerfully at noon, yet almost nobody lingers once the valley lights come on."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "uk_old_abbey_nave",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "text": "Since the witch trials of sixteen twelve, old folk around Pendle have kept a strict superstition: never joke about the condemned while standing on their hill."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "FARMER HUGH",
+      "pause_after_sec": 0.6,
+      "text": "Off the ridge before dark, lad. Speak their names in mockery up there, and the wind remembers your voice."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "text": "Owen stayed to film the sunset for his mates, laughing loudly as he dared the old legends of Pendle to show themselves."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "uk_threshold_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "text": "The valley wind dropped completely dead. A thick chill clamped round his throat, as though someone had pulled a cold woollen rope tight."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "uk_moorland_crossroads",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_victorian_lady",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "text": "Through the mist along the dry-stone wall stood three motionless silhouettes in old shawls, staring straight at him without blinking."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "uk_woodland_hollow",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "uk_traveler_coat",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "text": "Owen scrambled down the wet slope, slipping twice before reaching the village road. His camera battery had drained from full to zero."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "uk_cottage_window",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "uk_watchman_lantern",
+      "role": "dialogue",
+      "speaker": "FARMER HUGH",
+      "pause_after_sec": 1.2,
+      "text": "Next time you climb Pendle, keep your tongue still. Even the stones up there haven't forgiven sixteen twelve."
+    }
+  ]
+}
