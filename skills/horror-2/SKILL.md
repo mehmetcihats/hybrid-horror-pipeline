@@ -36,12 +36,9 @@ at virtually zero extra render time (~50–70 seconds per 80s video on RTX 4060)
      chilling slow hollow breath, `Teror` → running wet footsteps, `Twist` → distant Javanese pelog gong).
    - Drop real CC0 WAV files from Openverse/Freesound into `skills/horror-2/sfx/` with matching filenames
      to swap any cue effortlessly.
-4. **Chilling Atmospheric Animations v2.1 (`scripts/gen_horror2_fx.py` + `scripts/render_horror2.py`):**
-   - **Floating warm/cold dust motes & incense ash** rising slowly across light beams.
-   - **Gravity-accelerated falling wet soil clod + darkness impact pulse** synced right to `soil_drop_thud.wav` on `Pemicu` (Shot 5).
-   - **Dying-pelita double flicker + chilling near-blackout plunge** on `Klimaks` (Shot 6).
-   - **Looming shadow approach + creeping peripheral tunnel-vision shadow vignette** on tense beats (`Larangan`, `Pemicu`, `Klimaks`, `Teror`).
-   - **Living warm oil-lantern breathing halo** tracked to Mbah Darso's cubic ease-out glide, plus **dark breath fade transitions** into `Klimaks` & `Twist`.
+4. **Cubic Ease-Out Motion Curves (`scripts/render_horror2.py`):**
+   - Replaces linear sliding with smooth cubic deceleration (`1 - (1 - t/D)^3`) so silhouettes glide
+     naturally out of the mist and settle into an eerie dead stop.
 
 ## Execution Procedure
 
