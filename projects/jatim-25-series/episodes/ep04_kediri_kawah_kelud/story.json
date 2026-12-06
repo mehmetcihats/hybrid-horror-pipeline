@@ -1,0 +1,114 @@
+{
+  "episode_number": 4,
+  "slug": "ep04_kediri_kawah_kelud",
+  "region": "Kediri",
+  "title": "SUMPAH DARI DASAR KAWAH KELUD",
+  "subtitle_tag": "TAHAYUL KEDIRI · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Legenda sumpah Lembu Suro di Gunung Kelud Kediri & pantangan berkata somprono/kotor di area kawah.",
+  "fictional_protagonist": "Budi (sopir truk pasir lokal di lereng Kelud)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Siluet punggungan batu Gunung Kelud di bawah langit malam berkabut.",
+      "text": "Warga lereng Gunung Kelud tahu satu aturan yang tak pernah tertulis di papan wisata: jaga mulutmu, karena gunung ini masih mengingat satu sumpah lama."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan sosok besar berdiri di balik kabut kawah gelap.",
+      "text": "Dari kisah Lembu Suro yang dikhianati dan ditimbun di dalam sumur kawah, sampai cerita penjaga buaya putihnya... Kelud tidak pernah suka pada orang yang datang dengan mulut lancang."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK SUKIR",
+      "pause_after_sec": 0.6,
+      "visual_note": "Sopir senior di warung pasir mengingatkan Budi sebelum berangkat lembur.",
+      "text": "Bud, lek muat pasir bengi-bengi, ojo misuh-misuh ning ndhuwur. Kawah iku kupinge luwih tajem timbang menungso."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Jalur truk pasir sepi berkabut, Budi kesal karena bannya selip.",
+      "text": "Malam itu truk pasir Budi selip di tanjakan berbatu. Kesal dan capek, ia turun lalu memaki keras-keras ke arah jurang yang gelap."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Kerikil di tanah bergetar halus, kabut berbau belerang menyelimuti roda.",
+      "text": "Belum selesai kalimatnya, bau belerang dingin menyengat hidung. Dari dalam jurang, terdengar suara gemuruh rendah... seperti sesuatu yang besar sedang menghela napas."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Di ujung sorot kabut, siluet bertanduk tinggi berdiri diam menatap lurus ke arahnya.",
+      "text": "Lampu truknya berkedip dua kali lalu mati. Tepat di tepi tebing, berdiri bayangan hitam tinggi dengan kepala berat yang tak seperti manusia."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Budi tancap gas turun ke jalan desa, tapi kaca spionnya terus berembun.",
+      "text": "Budi langsung tancap gas turun tanpa menoleh. Tapi sampai masuk kampung, kaca truknya tetap berembun... dan ada bekas telapak tangan besar menempel di luar pintu."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK SUKIR",
+      "pause_after_sec": 1.2,
+      "visual_note": "Pak Sukir menatap puncak Kelud yang berkabut dari pos desa.",
+      "text": "Untung mung trukmu sing dicap, Bud. Lha lek kawah wis eling jenengmu, mlayu tekan endi ae tetep ketemu."
+    }
+  ]
+}

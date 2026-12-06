@@ -1,0 +1,114 @@
+{
+  "episode_number": 1,
+  "slug": "ep01_blitar_kuburan_gantung",
+  "region": "Blitar",
+  "title": "JANGAN SENTUH TANAHNYA",
+  "subtitle_tag": "TAHAYUL BLITAR · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Makam Gantung Pesanggrahan Djojodigdan Jl. Melati Blitar & mitos Ajian Pancasona (jasad tak boleh menyentuh tanah).",
+  "fictional_protagonist": "Raka (perantau muda yang penasaran)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_kamboja_organik",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Wide cungkup joglo tua di balik kabut Jl. Melati, cahaya pelita menyala di pintu.",
+      "text": "Di Blitar, ada satu makam tua yang kata orang tidak pernah benar-benar menyentuh tanah."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_kamboja_organik",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Jalan sepi malam hari, siluet pohon kamboja dan pagar bata tua.",
+      "text": "Orang-orang menyebutnya Kuburan Gantung. Konon pemiliknya dulu memegang Ajian Pancasona, ilmu lama yang membuat jasad bisa bangkit lagi kalau menyentuh bumi."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH DARSO",
+      "pause_after_sec": 0.6,
+      "visual_note": "Siluet Mbah Darso memegang lentera di depan gerbang cungkup.",
+      "text": "Le, kalau lewat sini malam Jumat, jangan sekali-kali lempar kerikil ke dalam... apalagi tanah."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Interior cungkup temaram: pusara tinggi tersangga, pakaian tua menggantung, Raka mengintip di pintu.",
+      "text": "Malam itu hujan baru reda. Raka, anak perantau yang penasaran, cuma mau melihat dari celah pintu kayu."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Close-up ambang pintu, gumpalan tanah basah meluncur jatuh ke bawah penyangga makam. Hening 1.1 dtk.",
+      "text": "Tapi sandalnya terpeleset di ambang pintu... dan segenggam tanah basah jatuh masuk, tepat di bawah penyangga makam."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Lampu pelita meredup perlahan di dalam cungkup, kain berhenti bergoyang.",
+      "text": "Seketika angin berhenti. Lampu pelita meredup. Dari balik nisan tinggi itu... terdengar suara napas panjang. Pelan sekali."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_kuluk_patih",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Siluet tinggi berkuluk bangsawan Jawa muncul diam di tengah jalan berkabut.",
+      "text": "Raka lari sekuat tenaga tanpa menoleh. Tapi di belakangnya, tidak ada langkah kaki... hanya bau tanah basah yang terus mengikuti."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH DARSO",
+      "pause_after_sec": 1.2,
+      "visual_note": "Mbah Darso berdiri sendiri menatap pintu cungkup yang terbuka sedikit.",
+      "text": "Bukan jasadnya yang digantung, Le... tapi janjinya. Dan malam ini, ada yang baru saja membangunkannya."
+    }
+  ]
+}

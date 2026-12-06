@@ -1,0 +1,114 @@
+{
+  "episode_number": 16,
+  "slug": "ep16_probolinggo_pasir_bromo",
+  "region": "Probolinggo",
+  "title": "BISIKAN DI LAUTAN PASIR BROMO",
+  "subtitle_tag": "TAHAYUL PROBOLINGGO · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos sakral kaldera Gunung Bromo Probolinggo: bayangan putih di lautan pasir & pantangan adat Tengger.",
+  "fictional_protagonist": "Rendra (anak muda kota yang meremehkan larangan pemandu lokal)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Hamparan lautan pasir Bromo gelap berkabut di bawah bulan dingin.",
+      "text": "Sebelum matahari terbit di Bromo, lautan pasirnya bukan tempat wisata. Bagi masyarakat Tengger, itu adalah halaman sakral yang punya aturan diam."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan putih samar melintas jauh di lautan pasir berkabut.",
+      "text": "Sudah lama beredar kisah tentang suara bisikan halus di tengah lautan pasir dan sosok putih yang muncul pada pengunjung yang bersikap sombong atau melanggar pantangan adat."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK SUTO",
+      "pause_after_sec": 0.6,
+      "visual_note": "Pemandu kuda warga Tengger mengingatkan Rendra sebelum turun ke pasir.",
+      "text": "Mas, ning lautan pasir ojo bengok-bengok sombong, lan ojo njupuk sesajen sing wis diseleh warga."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Rendra menendang kecil keranjang bunga sesajen di pinggir pasir sambil tertawa.",
+      "text": "Rendra cuma tertawa menganggapnya kolot. Saat menunggu sunrise, ia sengaja menendang kecil bunga sesajen di pinggir batu sambil merekamnya untuk bercanda."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Angin pasir berputar mendadak, ponselnya langsung mati total. Hening 1.1 dtk.",
+      "text": "Seketika angin pasir berputar kencang mengelilinginya. Ponselnya langsung mati total, dan suara teman-temannya yang cuma sepuluh meter jauhnya mendadak hilang."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Kabut pasir membentuk siluet putih tinggi tepat di hadapannya.",
+      "text": "Di tengah pusaran pasir putih, terdengar bisikan dingin memanggil namanya berkali-kali. Rendra terjatuh berlutut karena napasnya mendadak sesak sekali."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_mbah_lentera",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Pak Suto menemukan Rendra pucat di samping batu dan segera merapikan sesajen.",
+      "text": "Pak Suto segera berlari menarik Rendra keluar dari pusaran kabut, lalu merapikan kembali bunga yang tadi berserakan sambil berbisik memohon maaf dalam bahasa Tengger."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK SUTO",
+      "pause_after_sec": 1.2,
+      "visual_note": "Ponsel Rendra menyala lagi: video terakhirnya cuma berisi suara bisikan berat.",
+      "text": "Gunung iki ora tau ngganggu tamu sing sopan, Mas. Tapi lek kowe nantang, pasire dhewe sing bakal njawab."
+    }
+  ]
+}

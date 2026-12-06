@@ -1,0 +1,114 @@
+{
+  "episode_number": 13,
+  "slug": "ep13_situbondo_hutan_baluran",
+  "region": "Situbondo",
+  "title": "TANGISAN DI JALUR BALURAN",
+  "subtitle_tag": "TAHAYUL SITUBONDO · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos 'jalur tengkorak' Hutan Baluran Situbondo: suara tangisan misterius & bayangan melintas tiba-tiba di jalan.",
+  "fictional_protagonist": "Rizal (pemudik motor malam Situbondo–Banyuwangi)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Jalan lurus gelap sepanjang belasan kilometer membelah Hutan Baluran.",
+      "text": "Di Situbondo, ada jalan raya lurus sepanjang belasan kilometer tanpa satu pun lampu rumah warga. Orang menyebutnya Jalur Baluran."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Kabut tipis melintasi aspal gelap di antara semak savana & pohon tua.",
+      "text": "Selain gelap total, pengendara malam sering bercerita tentang bayangan yang melintas tiba-tiba di tengah jalan, dan suara tangisan pelan dari balik semak yang memancing orang berhenti."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PENJAGA POM",
+      "pause_after_sec": 0.6,
+      "visual_note": "Petugas pom bensin terakhir sebelum masuk Baluran memberi pesan singkat.",
+      "text": "Mas, lek mlebu Baluran bengi-bengi terus krungu wong nangis utowo njaluk tulung ning pinggir semak, gas terus ae. Ojo mandek dewekan."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Rizal berhenti di pinggir jalan karena mengira ada anak kecil tersesat menangis.",
+      "text": "Setengah jalan masuk hutan, Rizal mendengar suara tangisan lirih seperti anak kecil dari pinggir semak. Hatinya tidak tega, jadi ia memelankan motornya dan berhenti."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Suara tangisan berhenti seketika, lalu pindah terdengar tepat di belakang jok motornya.",
+      "text": "Rizal memanggil pelan ke arah semak. Tangisan itu langsung berhenti... lalu sedetik kemudian terdengar tawa lirih tepat di belakang telinganya."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Dari spion dan pinggir jalan, bayangan pucat melayang melintasi aspal tanpa kaki.",
+      "text": "Spion motornya menangkap sesuatu yang putih pucat berdiri di belakang jok. Begitu ia menoleh, tak ada siapa-siapa... tapi jok belakang motornya terasa berat."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Rizal memacu motor kencang menembus kabut sampai melihat lampu warung di ujung hutan.",
+      "text": "Ia memacu motornya sekuat tenaga hingga akhirnya keluar dari batas hutan dan berhenti di warung pertama dengan badan menggigil."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PENJAGA WARUNG",
+      "pause_after_sec": 1.2,
+      "visual_note": "Penjaga warung menunjuk ranting kering terselip di pegangan belakang motor Rizal.",
+      "text": "Sampeyan mau mandek ning tengah Baluran to, Mas? Untung sing mbonceng mau wis mudhun pas weruh lampu warung."
+    }
+  ]
+}

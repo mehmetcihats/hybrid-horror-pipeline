@@ -1,0 +1,114 @@
+{
+  "episode_number": 12,
+  "slug": "ep12_jember_alas_gumitir",
+  "region": "Jember",
+  "title": "TIKUNGAN TERAKHIR ALAS GUMITIR",
+  "subtitle_tag": "TAHAYUL JEMBER · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Urban legend Alas Gumitir jalur Jember–Banyuwangi: sosok hitam tinggi besar & sejarah kerja paksa kolonial.",
+  "fictional_protagonist": "Cak Rohman (sopir pikap sayur Jember–Banyuwangi)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Tikungan sempit berkabut di jalur pegunungan Alas Gumitir malam hari.",
+      "text": "Sopir sayur jurusan Jember menuju Banyuwangi selalu membunyikan klakson pendek tiga kali sebelum masuk tikungan gelap Alas Gumitir."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan tinggi besar berdiri di balik pepohonan tepi jurang.",
+      "text": "Jalur berliku di lereng gunung itu dulu dibuka dengan keringat dan nyawa pekerja paksa. Banyak pengendara malam bersumpah pernah melihat sosok hitam setinggi pohon berdiri di pinggir aspal."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "SOPIR SENIOR",
+      "pause_after_sec": 0.6,
+      "visual_note": "Rekan sopir di pasar sayur mengingatkan Rohman yang baru pertama bawa jalur malam.",
+      "text": "Man, ning Gumitir lek ono sing ngawe-awe ning pinggir jurang jam loro bengi, ojo mandek. Masio raine koyok wong biasa."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Pikap Rohman melaju kencang melewati tikungan berkabut tanpa membunyikan klakson.",
+      "text": "Malam itu Rohman mengejar waktu pasar subuh. Karena buru-buru, ia lupa membunyikan klakson saat masuk tikungan paling sepi di tengah hutan."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Mesin pikap mendadak mati total tepat di tepi jalan berkabut. Hening 1.1 dtk.",
+      "text": "Tepat di puncak tikungan, mesin pikapnya mendadak mati total. Lampu depan meredup, dan suasana hutan langsung sunyi seperti tak ada kehidupan."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Sosok hitam amat tinggi melangkah pelan melewati depan kap mobil, kepalanya setinggi dahan.",
+      "text": "Rohman menatap kaca depan. Dari balik kabut sebelah kiri, melintas pelan bayangan hitam yang amat tinggi... sampai kepalanya tak terlihat di atas atap mobil."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Rohman menunduk membaca doa; bak belakang pikapnya terasa berat lalu kembali ringan.",
+      "text": "Ia menunduk sambil terus berdoa dan menekan klakson pelan tiga kali. Terdengar bunyi berderit di bak belakang... lalu mesinnya tiba-tiba bisa menyala lagi."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "SOPIR SENIOR",
+      "pause_after_sec": 1.2,
+      "visual_note": "Di pasar subuh Banyuwangi, terpal sayur di bak belakang basah tanah merah.",
+      "text": "Lho Man, kok terpalmu ono bekas tapak sikil gedhe? Kowe mau sempat ngeterke penumpang tekan perbatasan yo?"
+    }
+  ]
+}

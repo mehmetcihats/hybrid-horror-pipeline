@@ -1,0 +1,329 @@
+{
+  "series": "TAHAYUL & CERITA RAKYAT JAWA TIMUR (25 EPISODE)",
+  "count": 25,
+  "episodes": [
+    {
+      "episode_number": 1,
+      "slug": "ep01_blitar_kuburan_gantung",
+      "region": "Blitar",
+      "title": "JANGAN SENTUH TANAHNYA",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep01_blitar_kuburan_gantung\\story.json",
+      "locations_used": [
+        "cungkup_makam_kabut",
+        "dalam_cungkup_pusara",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup"
+      ]
+    },
+    {
+      "episode_number": 2,
+      "slug": "ep02_banyuwangi_alas_purwo",
+      "region": "Banyuwangi",
+      "title": "SATU RANTING DARI ALAS PURWO",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep02_banyuwangi_alas_purwo\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 3,
+      "slug": "ep03_malang_coban_rondo",
+      "region": "Malang",
+      "title": "KABUT SORE DI COBAN RONDO",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep03_malang_coban_rondo\\story.json",
+      "locations_used": [
+        "jalan_desa_lampu_redup",
+        "jembatan_sungai_brantas",
+        "pendakian_kabut_gunung",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 4,
+      "slug": "ep04_kediri_kawah_kelud",
+      "region": "Kediri",
+      "title": "SUMPAH DARI DASAR KAWAH KELUD",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep04_kediri_kawah_kelud\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "jalan_desa_lampu_redup",
+        "pendakian_kabut_gunung",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 5,
+      "slug": "ep05_lumajang_arcapada_semeru",
+      "region": "Lumajang",
+      "title": "JANGAN MENOLEH DI ARCAPADA",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep05_lumajang_arcapada_semeru\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "pendakian_kabut_gunung",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 6,
+      "slug": "ep06_ngawi_benteng_pendem",
+      "region": "Ngawi",
+      "title": "DERAP SEPATU DI BENTENG PENDEM",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep06_ngawi_benteng_pendem\\story.json",
+      "locations_used": [
+        "jalan_desa_lampu_redup",
+        "pabrik_gula_lorong_tua",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 7,
+      "slug": "ep07_madiun_alas_saradan",
+      "region": "Madiun",
+      "title": "BUS MALAM DI ALAS SARADAN",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep07_madiun_alas_saradan\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 8,
+      "slug": "ep08_magetan_telaga_sarangan",
+      "region": "Magetan",
+      "title": "JANJI DI TEPI TELAGA SARANGAN",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep08_magetan_telaga_sarangan\\story.json",
+      "locations_used": [
+        "jembatan_sungai_brantas",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 9,
+      "slug": "ep09_malang_waduk_karangkates",
+      "region": "Malang",
+      "title": "PEREMPUAN DI TEPI KARANGKATES",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep09_malang_waduk_karangkates\\story.json",
+      "locations_used": [
+        "jalan_desa_lampu_redup",
+        "jembatan_sungai_brantas",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 10,
+      "slug": "ep10_pasuruan_alas_lali_jiwo",
+      "region": "Pasuruan",
+      "title": "PASAR YANG HILANG DI LALI JIWO",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep10_pasuruan_alas_lali_jiwo\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "pendakian_kabut_gunung",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 11,
+      "slug": "ep11_malang_gunung_kawi",
+      "region": "Malang",
+      "title": "DAUN DEWANDARU YANG JATUH",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep11_malang_gunung_kawi\\story.json",
+      "locations_used": [
+        "cungkup_makam_kabut",
+        "dalam_cungkup_pusara",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 12,
+      "slug": "ep12_jember_alas_gumitir",
+      "region": "Jember",
+      "title": "TIKUNGAN TERAKHIR ALAS GUMITIR",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep12_jember_alas_gumitir\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 13,
+      "slug": "ep13_situbondo_hutan_baluran",
+      "region": "Situbondo",
+      "title": "TANGISAN DI JALUR BALURAN",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep13_situbondo_hutan_baluran\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 14,
+      "slug": "ep14_bondowoso_pesanggrahan_tua",
+      "region": "Bondowoso",
+      "title": "PESTA TANPA TAMU DI BONDOWOSO",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep14_bondowoso_pesanggrahan_tua\\story.json",
+      "locations_used": [
+        "jalan_desa_lampu_redup",
+        "pabrik_gula_lorong_tua",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 15,
+      "slug": "ep15_mojokerto_gamelan_trowulan",
+      "region": "Mojokerto",
+      "title": "IRING-IRINGAN OBOR DI TROWULAN",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep15_mojokerto_gamelan_trowulan\\story.json",
+      "locations_used": [
+        "cungkup_makam_kabut",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 16,
+      "slug": "ep16_probolinggo_pasir_bromo",
+      "region": "Probolinggo",
+      "title": "BISIKAN DI LAUTAN PASIR BROMO",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep16_probolinggo_pasir_bromo\\story.json",
+      "locations_used": [
+        "pendakian_kabut_gunung",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 17,
+      "slug": "ep17_trenggalek_kali_bagong",
+      "region": "Trenggalek",
+      "title": "PENUNGGU PUTIH KALI BAGONG",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep17_trenggalek_kali_bagong\\story.json",
+      "locations_used": [
+        "jalan_desa_lampu_redup",
+        "jembatan_sungai_brantas",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 18,
+      "slug": "ep18_pacitan_goa_tabuhan",
+      "region": "Pacitan",
+      "title": "GAMELAN YANG TAK DITABUH",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep18_pacitan_goa_tabuhan\\story.json",
+      "locations_used": [
+        "dalam_cungkup_pusara",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 19,
+      "slug": "ep19_tulungagung_pantai_popoh",
+      "region": "Tulungagung",
+      "title": "OMBAK HIJAU PANTAI POPOH",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep19_tulungagung_pantai_popoh\\story.json",
+      "locations_used": [
+        "pantai_selatan_karang",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 20,
+      "slug": "ep20_ponorogo_alas_kedu",
+      "region": "Ponorogo",
+      "title": "DISEMBUNYIKAN DI ALAS KEDU",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep20_ponorogo_alas_kedu\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 21,
+      "slug": "ep21_gresik_bendung_sembayat",
+      "region": "Gresik",
+      "title": "DUA MATA DI BENDUNG SEMBAYAT",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep21_gresik_bendung_sembayat\\story.json",
+      "locations_used": [
+        "jembatan_sungai_brantas",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 22,
+      "slug": "ep22_lamongan_gunung_ratu",
+      "region": "Lamongan",
+      "title": "HARIMAU PUTIH DI GUNUNG RATU",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep22_lamongan_gunung_ratu\\story.json",
+      "locations_used": [
+        "cungkup_makam_kabut",
+        "dalam_cungkup_pusara",
+        "hutan_jati_berkabut",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 23,
+      "slug": "ep23_bojonegoro_hutan_jati_malo",
+      "region": "Bojonegoro",
+      "title": "JALAN YANG BERPUTAR DI MALO",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep23_bojonegoro_hutan_jati_malo\\story.json",
+      "locations_used": [
+        "hutan_jati_berkabut",
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 24,
+      "slug": "ep24_jatim_manten_tebu",
+      "region": "Kediri & Jember",
+      "title": "MALAM MANTEN TEBU DI PABRIK TUA",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep24_jatim_manten_tebu\\story.json",
+      "locations_used": [
+        "jalan_desa_lampu_redup",
+        "pabrik_gula_lorong_tua",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    },
+    {
+      "episode_number": 25,
+      "slug": "ep25_jatim_lampor_surup",
+      "region": "Jawa Timur",
+      "title": "SAAT LAMPOR LEWAT DI ATAS GENTENG",
+      "story_path": "C:\\Users\\Sangar\\.gemini\\antigravity\\scratch\\hybrid-horror-pipeline\\projects\\jatim-25-series\\episodes\\ep25_jatim_lampor_surup\\story.json",
+      "locations_used": [
+        "jalan_desa_lampu_redup",
+        "tanah_ambang_closeup",
+        "teras_rumah_limasan"
+      ]
+    }
+  ]
+}

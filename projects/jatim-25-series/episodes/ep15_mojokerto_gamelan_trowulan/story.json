@@ -1,0 +1,114 @@
+{
+  "episode_number": 15,
+  "slug": "ep15_mojokerto_gamelan_trowulan",
+  "region": "Mojokerto",
+  "title": "IRING-IRINGAN OBOR DI TROWULAN",
+  "subtitle_tag": "TAHAYUL MOJOKERTO · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos situs bekas Majapahit di Trowulan Mojokerto: suara gamelan & iring-iringan prajurit gaib malam hari.",
+  "fictional_protagonist": "Darto (petani yang menjaga pengairan sawah dekat situs candi)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Siluet gapura bata merah kuno Majapahit berdiri megah di balik kabut malam.",
+      "text": "Di Trowulan, Mojokerto, petani tua tahu kapan harus pulang dari sawah: saat malam Jumat Kliwon dan suara gamelan terdengar dari arah tanah kosong."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_kuluk_patih",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan prajurit kerajaan berbaris samar di kejauhan kabut.",
+      "text": "Sebagai bekas pusat Kerajaan Majapahit, tanah Trowulan menyimpan ratusan situs kuno. Warga percaya pada malam tertentu, iring-iringan abdi dalem dan prajurit masa lalu masih melintas di jalur lama mereka."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH KUSNO",
+      "pause_after_sec": 0.6,
+      "visual_note": "Petani sepuh mengingatkan Darto saat memperbaiki saluran air sore itu.",
+      "text": "To, lek bengi krungu gong karo derap jaran cedhak bata candi, minggiro nang pematang. Ojo ngadeg ning tengah dalan."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Darto pulang larut membawa cangkul melintasi jalan setapak dekat situs candi.",
+      "text": "Malam itu Darto ketiduran di gubuk sawah sampai lewat tengah malam. Saat berjalan pulang di jalan tanah dekat reruntuhan bata, kabut mendadak turun."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Tanah bergetar halus oleh irama derap kaki dan tabuhan kendang pelan. Hening 1.1 dtk.",
+      "text": "Dari ujung jalan yang gelap, terlihat barisan cahaya obor bergerak pelan ke arahnya, diiringi suara gong yang dalam sekali."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_kuluk_patih",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Iring-iringan bayangan melintas di jalan setapak, api obornya tidak menerangi tanah.",
+      "text": "Darto buru-buru minggir jongkok di pematang sawah. Yang bikin bulu kuduknya berdiri: obor-obor itu menyala terang... tapi tak satu pun yang punya bayangan di tanah."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Darto menunduk sampai suara gamelan menjauh dan angin kembali hangat.",
+      "text": "Ia menunduk kaku menahan napas sampai suara gamelan perlahan hilang ditelan malam. Saat ia mendongak, jalan setapak itu kembali sepi dan gelap."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH KUSNO",
+      "pause_after_sec": 1.2,
+      "visual_note": "Mbah Kusno tersenyum tenang sambil melihat cangkul Darto.",
+      "text": "Apik kowe langsung minggir, To. Soale sing liwat mau dudu wong desa kene... awake dhewe iki mung numpang urip ning tilas kerajaane."
+    }
+  ]
+}

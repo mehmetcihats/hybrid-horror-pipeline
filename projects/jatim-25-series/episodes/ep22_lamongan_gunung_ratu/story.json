@@ -1,0 +1,114 @@
+{
+  "episode_number": 22,
+  "slug": "ep22_lamongan_gunung_ratu",
+  "region": "Lamongan",
+  "title": "HARIMAU PUTIH DI GUNUNG RATU",
+  "subtitle_tag": "TAHAYUL LAMONGAN · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Legenda Makam Dewi Andongsari (ibunda Gajah Mada) di Gunung Ratu Lamongan & mitos harimau putih penjaga makam.",
+  "fictional_protagonist": "Tono (pemburu barang antik ilegal yang menyelinap malam hari)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_kamboja_organik",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Cungkup makam tua di puncak bukit Gunung Ratu Lamongan tertutup kabut malam.",
+      "text": "Di kawasan Gunung Ratu, Lamongan, ada makam kuno yang dipercaya sebagai peristirahatan ibunda Mahapatih Gajah Mada. Dan konon, penjaganya tidak pernah tidur."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Pusara kuno remang-remang dengan cahaya pelita lembut.",
+      "text": "Peziarah yang datang dengan niat baik selalu pulang dengan hati tenang. Tapi bagi siapa pun yang datang diam-diam dengan niat mencuri atau merusak, warga percaya harimau putih penjaga akan menampakkan diri."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "WARGA DESA",
+      "pause_after_sec": 0.6,
+      "visual_note": "Warga desa di kaki bukit menegur Tono yang membawa tas perkakas.",
+      "text": "Mas, arep munggah bengi-bengi? Ning ndhuwur iku panggonan suci, ojo pisan-pisan duwe niat njupuk opo-opo."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Tono menyelinap ke belakang cungkup membawa linggis kecil mencari benda pusaka.",
+      "text": "Tono tidak peduli. Ia mendengar rumor ada peninggalan kuno di sekitar bukit, lalu menyelinap lewat semak belakang sambil membawa linggis kecil di tasnya."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Linggisnya baru menyentuh tanah, langsung terdengar geraman rendah menggetarkan dada.",
+      "text": "Baru sekali ujung linggisnya menancap ke tanah dekat pagar batu, seluruh jangkrik langsung berhenti. Dari balik pohon kamboja terdengar geraman rendah yang menggetarkan tanah."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Di gerbang cungkup berkabut, siluet besar pucat dengan dua mata bersinar berdiri menghalangi jalan.",
+      "text": "Tono menyorotkan senternya. Tepat di jalan turun, berdiri sosok besar berwarna putih pucat seperti harimau, menatap tenang tanpa bergerak sedikit pun."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Tono menjatuhkan tas linggisnya, berlutut minta ampun, lalu berlari turun.",
+      "text": "Tas perkakasnya jatuh begitu saja. Tono langsung bersujud memohon ampun. Begitu ia mengangkat kepala, jalan setapak itu sudah kosong dan ia berlari turun tanpa pernah kembali."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "WARGA DESA",
+      "pause_after_sec": 1.2,
+      "visual_note": "Pagi harinya warga menemukan linggis Tono patah bersih jadi dua di dekat pagar.",
+      "text": "Sing njogo Gunung Ratu ora tau nyakiti tamu sing sopan, Mas. Sing dipatahke mung niat elek sing mbok gowo munggah."
+    }
+  ]
+}

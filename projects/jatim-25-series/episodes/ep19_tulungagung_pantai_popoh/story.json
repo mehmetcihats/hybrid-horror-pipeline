@@ -1,0 +1,114 @@
+{
+  "episode_number": 19,
+  "slug": "ep19_tulungagung_pantai_popoh",
+  "region": "Tulungagung",
+  "title": "OMBAK HIJAU PANTAI POPOH",
+  "subtitle_tag": "TAHAYUL TULUNGAGUNG · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Pantangan mutlak baju hijau di Pantai Selatan (Popoh/Gemah) Tulungagung terkait kepercayaan penguasa Laut Selatan.",
+  "fictional_protagonist": "Arif (nelayan/pekerja perantau yang baru pertama ke pesisir selatan)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pantai_selatan_karang",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_kamboja_organik",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Ombak gelap Samudra Hindia menghantam karang Pantai Popoh di bawah bulan.",
+      "text": "Sepanjang pesisir selatan Tulungagung, ada satu warna yang tak pernah berani dipakai warga saat turun ke bibir pantai: hijau."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pantai_selatan_karang",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_perempuan_kebaya",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Siluet perempuan berkebaya samar di atas tebing karang berkabut.",
+      "text": "Dari Pantai Popoh sampai Gemah, nelayan turun-temurun percaya ombak selatan punya penguasa sendiri. Memakai warna kebesarannya dianggap seperti menantang... atau menawarkan diri."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH WARUNG",
+      "pause_after_sec": 0.6,
+      "visual_note": "Mbah pemilik warung kopi pesisir menegur kaos hijau tua yang dipakai Arif.",
+      "text": "Le, kaosmu ijo. Ganti sik nganggo klambi ireng wae nek arep mudhun nang karang sore iki."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "pantai_selatan_karang",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Arif meremehkan peringatan itu dan tetap duduk memancing di ujung karang.",
+      "text": "Karena menganggap itu cuma mitos orang tua, Arif tetap berjalan ke ujung karang rendah sambil memandangi ombak besar yang mulai gelap."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Laut mendadak surut aneh selama beberapa detik, lalu satu ombak tinggi datang tanpa angin.",
+      "text": "Anehnya, ombak yang tadi biasa saja mendadak surut jauh... lalu dari kejauhan datang satu gulungan ombak tinggi yang mengarah lurus tepat ke batu tempat ia duduk."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pantai_selatan_karang",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_perempuan_kebaya",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Di puncak kabut ombak, tampak siluet perempuan berdiri tenang menatapnya.",
+      "text": "Air dingin menghantam lututnya, menarik tubuhnya ke arah laut dengan tenaga yang tak masuk akal. Di balik cipratan kabut laut, ia melihat siluet perempuan berkebaya menatap tenang."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "pantai_selatan_karang",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Nelayan lokal menarik lengan Arif naik ke karang tinggi tepat waktu.",
+      "text": "Untung seorang nelayan lokal sigap menarik kerah bajunya ke atas karang. Kaos hijau yang dipakainya robek tersangkut karang dan langsung hanyut ditelan ombak."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "pantai_selatan_karang",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH WARUNG",
+      "pause_after_sec": 1.2,
+      "visual_note": "Mbah pemilik warung menyodorkan teh hangat kepada Arif yang pucat.",
+      "text": "Sing digowo ombak mau mung kaosmu, Le. Syukuro, soale segoro kidul jarang gelem mulihke wong sing wis dicekel."
+    }
+  ]
+}

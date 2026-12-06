@@ -1,0 +1,114 @@
+{
+  "episode_number": 6,
+  "slug": "ep06_ngawi_benteng_pendem",
+  "region": "Ngawi",
+  "title": "DERAP SEPATU DI BENTENG PENDEM",
+  "subtitle_tag": "TAHAYUL NGAWI · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Urban legend Benteng Pendem Van Den Bosch Ngawi: suara derap sepatu serdadu kolonial berpatroli malam hari.",
+  "fictional_protagonist": "Hendra (penjaga malam pengganti di sekitar area benteng)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Lorong bata melengkung tua Benteng Pendem dalam kabut malam Ngawi.",
+      "text": "Di Ngawi, warga sekitar Benteng Pendem tidak pernah heran kalau tengah malam masih terdengar suara langkah sepatu bot di lorong kosong."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan serdadu tinggi melintas di balik lengkungan bata tua.",
+      "text": "Benteng peninggalan tahun 1845 itu dulu dibangun dengan ribuan nyawa pekerja paksa dan serdadu. Konon sebagian dari mereka tidak pernah tahu kalau perang sudah selesai."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK RT",
+      "pause_after_sec": 0.6,
+      "visual_note": "Penjaga lama menyerahkan senter dan kunci gerbang kepada Hendra.",
+      "text": "Dra, jam rolas bengi lek krungu suara barisan mlaku ning lorong kulon, cukup meneng ning pos. Ojo disenteri."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Hendra berjalan masuk lorong bata dengan senter saat mendengar suara langkah.",
+      "text": "Malam pertama jaga, tepat pukul dua belas lebih sepuluh, Hendra mendengar suara sepatu berbaris rapi. Ia mengira ada penyusup, lalu berjalan menyenteri lorong barat."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Suara derap puluhan sepatu berhenti serentak tepat di depan ambang lorong. Hening 1.1 dtk.",
+      "text": "Satu... dua... satu... dua... Tiba-tiba puluhan langkah itu berhenti serentak, tepat tiga meter di depan sorot senternya."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Lantai lorong kosong, tapi bayangan di dinding menunjukkan barisan tentara menoleh ke arahnya.",
+      "text": "Lorong di depannya benar-benar kosong. Tapi saat Hendra melirik dinding bata di sampingnya... bayangan barisan serdadu itu masih ada di sana, dan semuanya menoleh ke arahnya."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Hendra mundur cepat keluar gerbang menuju pos jaga dengan napas terengah.",
+      "text": "Ia mundur perlahan tanpa berani mematikan senter, lalu lari ke pos depan. Pintu besi gerbang yang tadi terbuka... tertutup sendiri dengan bunyi keras."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK RT",
+      "pause_after_sec": 1.2,
+      "visual_note": "Pagi hari penjaga lama menunjukkan absen pos jaga yang aneh.",
+      "text": "Wis tak kandhani ojo disenteri, Dra. Soale saben ono wong anyar nyenteri barisan iku, sesuke mesti dijak patroli bareng."
+    }
+  ]
+}

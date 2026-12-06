@@ -1,0 +1,114 @@
+{
+  "episode_number": 5,
+  "slug": "ep05_lumajang_arcapada_semeru",
+  "region": "Lumajang",
+  "title": "JANGAN MENOLEH DI ARCAPADA",
+  "subtitle_tag": "TAHAYUL LUMAJANG · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Pantangan jalur pendakian Arcapada Gunung Semeru Lumajang: dilarang menoleh ke belakang & mengeluh saat kabut.",
+  "fictional_protagonist": "Fajar (pendaki pemula yang tertinggal rombongan)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Jalur batu pegunungan tinggi dalam kabut dingin malam Lumajang.",
+      "text": "Para pendaki lama di Gunung Semeru punya satu pesan sebelum masuk kawasan Arcapada: kalau ada yang memanggil namamu dari belakang, teruslah berjalan."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sosok_kuluk_patih",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Siluet batu arca tua di antara cemara berkabut.",
+      "text": "Semeru dipercaya sebagai paku tanah Jawa. Di sekitar Arcapada, batas antara jalur pendaki dan jalur penghuni lama gunung disebut paling tipis saat malam."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PORTER LAMA",
+      "pause_after_sec": 0.6,
+      "visual_note": "Porter senior Semeru di pos istirahat memberi pesan tenang.",
+      "text": "Mas, lek kesel ojo sambat kebangeten. Lan lek krungu suoro koncomu nyeluk seko mburi pas sepi, ojo langsung noleh."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_pendaki_ransel",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Fajar berjalan tertinggal sendiri dengan ransel berat di tengah kabut.",
+      "text": "Pukul dua dini hari, Fajar tertinggal beberapa puluh meter di belakang teman-temannya. Napasnya habis, lalu ia bergumam kesal menyalahkan jalur yang tak kunjung sampai."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Suara langkah di kerikil berhenti tepat di belakang sepatunya. Hening 1.1 dtk.",
+      "text": "Tepat di belakang punggungnya, terdengar suara napas dan panggilan pelan... persis suara sahabatnya sendiri: Jar, tunggu sebentar."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Fajar menoleh; bayangan di belakang berdiri terlalu tinggi dan tidak memakai ransel.",
+      "text": "Fajar lupa pantangan itu dan langsung menoleh. Yang berdiri di belakangnya bukan temannya... melainkan bayangan gelap tanpa ransel yang tersenyum diam di balik kabut."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_pendaki_ransel",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Fajar tersandung mundur dan berlari kencang menuju cahaya tenda di depan.",
+      "text": "Ia berlari membabi buta sampai akhirnya menabrak rombongannya sendiri di depan. Semua temannya ternyata sudah lengkap sejak awal... tak ada satu pun di belakang."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_pendaki_ransel",
+      "role": "dialogue",
+      "speaker": "TEMAN FAJAR",
+      "pause_after_sec": 1.2,
+      "visual_note": "Siluet rombongan di depan tenda menatap jaket Fajar yang basah embun.",
+      "text": "Jar, kita semua dari tadi di depanmu... terus kenapa di pundak jaketmu ada bekas jari dingin kayak baru dipegang orang?"
+    }
+  ]
+}

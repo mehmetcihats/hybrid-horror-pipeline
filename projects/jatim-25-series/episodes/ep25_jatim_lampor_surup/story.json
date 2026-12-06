@@ -1,0 +1,114 @@
+{
+  "episode_number": 25,
+  "slug": "ep25_jatim_lampor_surup",
+  "region": "Jawa Timur",
+  "title": "SAAT LAMPOR LEWAT DI ATAS GENTENG",
+  "subtitle_tag": "TAHAYUL JAWA TIMUR · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos Lampor (keranda terbang pembawa pagebluk) & pamali Jawa Timur 'ora oleh metu pas surup/maghrib'.",
+  "fictional_protagonist": "Pak Yanto (penjaga pos kamling kampung di Jawa Timur)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_kamboja_organik",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Teras rumah limasan & pos kamling kampung saat langit senja berubah gelap.",
+      "text": "Orang tua di kampung-kampung Jawa Timur punya satu larangan yang sampai sekarang masih bikin merinding: tutup pintu saat surup, dan jangan pernah keluar kalau mendengar suara angin aneh di atas genteng."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "prop_keranda_bayangan",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan keranda gelap melayang samar di atas deretan atap kampung berkabut.",
+      "text": "Mereka menyebutnya Lampor... bayangan keranda terbang pembawa pagebluk. Konon kalau Lampor melewati sebuah kampung dan pintu rumah terbuka, salah satu penghuninya akan ikut dipanggil."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH PUTRI",
+      "pause_after_sec": 0.6,
+      "visual_note": "Mbah Putri menutup jendela kayu sambil mengingatkan Pak Yanto di pos kamling.",
+      "text": "To, bengi iki angine abot lan amis. Lek krungu wong ngetok lawang tapi ora ngucap salam, ojo tau dibukak."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Anjing kampung melolong bersamaan; Pak Yanto keluar pos kamling melihat ujung gang.",
+      "text": "Tepat pukul sebelas malam, semua anjing kampung berhenti menggonggong dan berubah melolong pelan. Pak Yanto keluar dari pos kamling karena mengira ada maling di ujung gang."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Angin dingin menyapu genteng dengan bunyi derit kayu & rantai pelan. Hening 1.1 dtk.",
+      "text": "Langit di atas genteng mendadak terasa gelap sekali. Terdengar suara angin berat seperti kain lebar dikibaskan... diikuti bunyi ketukan pelan di pintu rumah sebelah."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "prop_keranda_bayangan",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Bayangan hitam memanjang seperti keranda melayang rendah di atas atap rumah warga.",
+      "text": "Pak Yanto mendongak dengan jantung hampir berhenti. Tepat di atas atap rumah ujung gang, melayang bayangan hitam memanjang seperti keranda yang diapit dua siluet tinggi."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_mbah_lentera",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Pak Yanto segera memukul kentongan tanda bahaya dan berteriak menyuruh warga menutup pintu.",
+      "text": "Ia langsung berlari memukul kentongan bambu bertalu-talu dan berteriak menyuruh semua warga merapatkan pintu. Bayangan di atas genteng itu melaju cepat lalu lenyap ke arah sawah."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH PUTRI",
+      "pause_after_sec": 1.2,
+      "visual_note": "Esok paginya satu rumah kosong di ujung gang pintunya ternyata sedikit terbuka.",
+      "text": "Alhamdulillah kampung iki slamet, To... tapi ngerti ora, mau bengi ketokane wis sempat mandek ning ngarep omahmu dhisik."
+    }
+  ]
+}

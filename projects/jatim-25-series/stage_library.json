@@ -1,0 +1,87 @@
+{
+  "series_name": "TAHAYUL & CERITA RAKYAT JAWA TIMUR (25 EPISODE)",
+  "architecture": "Hybrid C (10 Reusable 3D Blender EEVEE Stages + Upgraded 2D Silhouettes + FFmpeg NVENC)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "loop_frames_per_stage": 36,
+  "stages_3d": [
+    {
+      "id": "cungkup_makam_kabut",
+      "name": "Cungkup Makam & Gapura Tua",
+      "desc": "Atap joglo/limasan cungkup keramat, pilar gapura batu tua, pintu kayu sedikit terbuka dengan cahaya pelita & kabut volumetrik.",
+      "default_mood": "kelir_amber_moon"
+    },
+    {
+      "id": "dalam_cungkup_pusara",
+      "name": "Interior Cungkup / Pusara Keramat",
+      "desc": "Ruang dalam cungkup remang-remang, pusara tinggi/berundak dengan kain/jubah menggantung pelan, cahaya pelita dari lantai.",
+      "default_mood": "kelir_amber_moon"
+    },
+    {
+      "id": "jalan_desa_lampu_redup",
+      "name": "Gang / Jalan Desa Malam Lampu Kuning",
+      "desc": "Jalan kampung/kota tua Jatim basah sehabis hujan, tembok pagar bata tua, satu lampu jalan kuning redup & kabut tipis.",
+      "default_mood": "kelir_cold_tension"
+    },
+    {
+      "id": "hutan_jati_berkabut",
+      "name": "Jalur Alas / Hutan Jati Berkabut",
+      "desc": "Koridor pohon jati/bambu tinggi di kiri-kanan jalan tanah atau aspal sepi, kabut pekat rendah & rembulan dingin di ujung jalan.",
+      "default_mood": "kelir_cold_tension"
+    },
+    {
+      "id": "jembatan_sungai_brantas",
+      "name": "Tepi Sungai / Jembatan / Bendungan Malam",
+      "desc": "Aliran sungai/waduk gelap memantulkan cahaya bulan, pagar jembatan tua atau tepian batu berkabut dingin.",
+      "default_mood": "kelir_cold_tension"
+    },
+    {
+      "id": "pabrik_gula_lorong_tua",
+      "name": "Lorong Pabrik Gula / Bangunan Kolonial Tua",
+      "desc": "Arsitektur bata kolonial melengkung, jendela tinggi berjeruji, bekas rel lori/mesin gelap, sinar bulan menembus debu.",
+      "default_mood": "kelir_amber_moon"
+    },
+    {
+      "id": "pantai_selatan_karang",
+      "name": "Pantai Selatan & Tebing Karang Malam",
+      "desc": "Ombak gelap Samudra Hindia, siluet tebing karang menjulang, kabut laut dingin & bulan purnama di atas cakrawala.",
+      "default_mood": "kelir_cold_tension"
+    },
+    {
+      "id": "pendakian_kabut_gunung",
+      "name": "Jalur Pendakian / Arcapada Berkabut",
+      "desc": "Punggungan batu pegunungan vulkanik, pohon cemara gunung miring, arca/batu penanda jalur di tengah lautan kabut.",
+      "default_mood": "kelir_cold_tension"
+    },
+    {
+      "id": "teras_rumah_limasan",
+      "name": "Teras Rumah Limasan / Pos Kamling Malam",
+      "desc": "Teras kayu rumah kampung Jawa Timur atau pos ronda dengan lampu teplok/bohlam kuning 5 watt menghadap pekarangan gelap.",
+      "default_mood": "kelir_amber_moon"
+    },
+    {
+      "id": "tanah_ambang_closeup",
+      "name": "Close-Up Ambang Pintu & Tanah Basah",
+      "desc": "Sudut rendah dramatis ke tanah basah/batu keramat/ambang pintu kayu dengan celah cahaya dingin & bayangan gelap mendekat.",
+      "default_mood": "kelir_cold_tension"
+    }
+  ],
+  "upgraded_2d_silhouettes": [
+    "frame_kamboja_organik",
+    "frame_bambu_rimbun",
+    "frame_beringin_akar",
+    "char_mbah_lentera",
+    "char_warga_pemuda",
+    "char_perempuan_kebaya",
+    "char_sopir_pekerja",
+    "char_pendaki_ransel",
+    "char_sosok_kuluk_patih",
+    "char_sosok_tinggi_gelap",
+    "char_sosok_putih_kabut",
+    "prop_keranda_bayangan",
+    "prop_lentera_teplok"
+  ]
+}

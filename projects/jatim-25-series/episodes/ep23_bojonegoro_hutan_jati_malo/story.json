@@ -1,0 +1,114 @@
+{
+  "episode_number": 23,
+  "slug": "ep23_bojonegoro_hutan_jati_malo",
+  "region": "Bojonegoro",
+  "title": "JALAN YANG BERPUTAR DI MALO",
+  "subtitle_tag": "TAHAYUL BOJONEGORO · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Fenomena mitos 'jalan memutar secara gaib' di jalur hutan jati perbatasan Bojonegoro–Cepu (Malo).",
+  "fictional_protagonist": "Agus (sopir pengiriman barang malam Bojonegoro–Cepu)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Jalan aspal sepi membelah hutan jati tua Bojonegoro di tengah malam.",
+      "text": "Pernah merasa menyetir lurus satu jam penuh, tapi terus melewati pos ronda yang sama? Sopir malam di hutan jati perbatasan Bojonegoro menyebutnya jalan diputar."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Barisan pohon jati identik di kiri dan kanan jalan berkabut.",
+      "text": "Jalur hutan jati Malo menuju Cepu terkenal sepi dan gelap. Banyak pengendara bercerita pernah berputar-putar di ruas jalan yang sama berjam-jam padahal bensin mereka terus berkurang."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK POS",
+      "pause_after_sec": 0.6,
+      "visual_note": "Penjaga warung pinggir jalan Bojonegoro mengingatkan Agus yang mengantuk.",
+      "text": "Gus, lek mlebu alas jati wis liwat jam rolas terus ngrasa dalan kok ora entek-entek, mandek sedhela, matikno lampu, terus ndonga."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Agus tetap memacu mobilnya dalam keadaan setengah mengantuk dan kesal.",
+      "text": "Agus mengejar jadwal kirim subuh. Dua puluh menit masuk hutan, ia melewati sebuah pos kayu reyot bercat putih di sebelah kiri jalan."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Dua puluh menit kemudian ia melewati pos kayu reyot yang persis sama lagi. Hening 1.1 dtk.",
+      "text": "Lima belas menit menyetir lurus tanpa belokan, di sebelah kiri... muncul lagi pos kayu reyot yang persis sama. Lalu ketiga kalinya. Dan keempat kalinya."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Pada putaran keempat, ada sosok gelap duduk diam di dalam pos reyot itu menunjuk ke arah belakang.",
+      "text": "Di putaran keempat, bulu kuduk Agus langsung berdiri. Kali ini pos reyot itu tidak kosong... ada sosok gelap duduk diam di dalam, pelan mengangkat tangan menunjuk ke arah mobilnya."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Agus segera mengerem, mematikan lampu 10 detik, dan membaca doa keras-keras.",
+      "text": "Teringat pesan tadi, Agus langsung mengerem, mematikan lampu mobil dalam gelap total, dan berdoa. Sepuluh detik kemudian ia menyalakan lampu lagi... pos reyot itu sudah lenyap."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK POS",
+      "pause_after_sec": 1.2,
+      "visual_note": "Agus tiba di kota tujuan; odometer mobilnya hanya bertambah dua kilometer padahal sudah dua jam.",
+      "text": "Untung kowe eling mandek, Gus. Lha lek diteruske nganti esuk, mobilmu iso ketemu ning tengah tegalan jati."
+    }
+  ]
+}

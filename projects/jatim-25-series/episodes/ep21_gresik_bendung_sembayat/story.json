@@ -1,0 +1,114 @@
+{
+  "episode_number": 21,
+  "slug": "ep21_gresik_bendung_sembayat",
+  "region": "Gresik",
+  "title": "DUA MATA DI BENDUNG SEMBAYAT",
+  "subtitle_tag": "TAHAYUL GRESIK · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos aliran Bengawan Solo di Bendung Gerak Sembayat Gresik: penunggu buaya putih & pantangan lalai adat air.",
+  "fictional_protagonist": "Hadi (penjaga tambak malam di dekat aliran Bengawan Solo)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Aliran lebar Bengawan Solo di Gresik berkabut dingin di bawah sinar bulan.",
+      "text": "Penjaga tambak di sekitar aliran Bengawan Solo, Gresik, tahu tanda saat air sedang tidak ramah: ketika ikan-ikan mendadak diam dan permukaan air menjadi licin seperti minyak."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Struktur pintu air bendungan gelap menjulang di balik kabut malam.",
+      "text": "Dari dulu warga pesisir sungai meyakini aliran besar ini punya penjaga lama berwujud buaya putih. Ia jarang menampakkan diri, kecuali saat seseorang melanggar pantangan di tepi air."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "CAK MAT",
+      "pause_after_sec": 0.6,
+      "visual_note": "Penjaga tambak senior berpesan kepada Hadi sebelum giliran jaga malam.",
+      "text": "Di, bengi iki banyu pasang. Ojo mbok guwak kotoran opo bangkai ning cedhak pintu air. Sing ning ngisor ora seneng diwenehi sembarangan."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Hadi malas berjalan jauh dan membuang ember sisa tambak langsung ke pintu air.",
+      "text": "Karena hujan gerimis dan malas berjalan ke pembuangan belakang, Hadi menumpahkan seember sisa ikan busuk langsung ke pusaran pintu air."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Embernya seolah ditarik arus balik yang aneh, lalu permukaan air terbelah pelan.",
+      "text": "Baru saja ia membalikkan badan, terdengar bunyi cipratan besar dari bawah pintu air. Saat senternya menyorot ke bawah, airnya berputar melawan arus."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Di tengah pusaran air gelap, sepasang mata pucat tenang mengambang menatapnya.",
+      "text": "Tepat di bawah pijakan beton tempatnya berdiri, muncul dua titik mata putih pucat mengambang diam. Panjang bayangan di bawahnya hampir selebar pintu air."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Hadi lari masuk gubuk tambak; suara air menampar tiang kayu sepanjang malam.",
+      "text": "Hadi langsung lari masuk gubuk tambak dan menutup pintu. Sampai subuh, tiang kayu gubuknya terasa bergetar pelan seperti disenggol sesuatu yang besar di dalam air."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "CAK MAT",
+      "pause_after_sec": 1.2,
+      "visual_note": "Paginya ember plastik Hadi ditemukan terbalik rapi di depan pintu gubuknya.",
+      "text": "Dheweke mung mbalekno embermu, Di. Lek kowe nganggep kali iki tempat sampah, liya dina dudu ember sing ditarik."
+    }
+  ]
+}

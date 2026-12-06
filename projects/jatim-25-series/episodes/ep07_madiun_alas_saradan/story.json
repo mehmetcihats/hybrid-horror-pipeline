@@ -1,0 +1,114 @@
+{
+  "episode_number": 7,
+  "slug": "ep07_madiun_alas_saradan",
+  "region": "Madiun",
+  "title": "BUS MALAM DI ALAS SARADAN",
+  "subtitle_tag": "TAHAYUL MADIUN · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos Alas Saradan Madiun: jalur hutan jati angker dengan legenda 'bus hantu' bagi penumpang larut malam.",
+  "fictional_protagonist": "Yusuf (buruh pabrik yang pulang lembur ke Madiun)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Jalan raya membelah hutan jati Alas Saradan yang gelap dan berkabut.",
+      "text": "Kalau kamu kemalaman di pinggir jalan Alas Saradan, Madiun, lihat dulu wajah penumpangnya sebelum naik bus yang berhenti di depanmu."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Barisan pohon jati tinggi di kiri kanan aspal sepi.",
+      "text": "Sejak dulu jalur hutan jati ini dikenal wingit. Sopir-sopir lama sering bercerita tentang bus malam tua yang berjalan tanpa suara klakson dan hanya menjemput orang yang sedang lengah."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "TUKANG KOPI",
+      "pause_after_sec": 0.6,
+      "visual_note": "Penjual kopi pinggir jalan mengingatkan Yusuf yang menunggu angkutan.",
+      "text": "Mas, wis jam siji. Lek ono bis lawas mandek tapi lampune remeng-remeng lan ora ono kernet mbengok, mending ngenteni esuk ae."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Yusuf lelah dan langsung melangkah naik saat sebuah bus tua berhenti pelan di kabut.",
+      "text": "Karena istrinya sedang sakit di rumah, Yusuf tidak mau menunggu pagi. Begitu sebuah bus tua berhenti pelan di tepi kabut, ia langsung naik dan duduk di bangku tengah."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Suasana dalam gelap dingin, tidak ada suara mesin, penumpang semua menunduk. Hening 1.1 dtk.",
+      "text": "Anehnya, di dalam bus bau daun jati basah sangat menyengat. Semua penumpang duduk kaku menunduk... dan tak seorang pun menoleh saat ia membayar ongkos."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Kondektur berdiri diam di lorong gelap tanpa bayangan wajah.",
+      "text": "Saat Yusuf menyentuh bahu penumpang di sebelahnya untuk bertanya sudah sampai mana, baju orang itu basah dingin... seperti baru diangkat dari tanah."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Yusuf panik dan melompat turun, sadar dirinya duduk di bangku batu pinggir hutan.",
+      "text": "Yusuf berteriak minta berhenti dan melompat ke pintu. Begitu kakinya menyentuh tanah, cahaya lampu lenyap. Ia ternyata berdiri sendirian di tengah hutan jati yang gelap total."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "TUKANG KOPI",
+      "pause_after_sec": 1.2,
+      "visual_note": "Uang ongkos yang tadi diserahkan Yusuf ternyata berubah jadi daun jati kering di tangannya.",
+      "text": "Untung kowe durung nganti tekan terminal sing dituju, Mas. Soale bis iku tujuane ora ono ning peta Madiun."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "episode_number": 9,
+  "slug": "ep09_malang_waduk_karangkates",
+  "region": "Malang",
+  "title": "PEREMPUAN DI TEPI KARANGKATES",
+  "subtitle_tag": "TAHAYUL MALANG · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Urban legend Waduk Karangkates (Bendungan Sutami) Malang: penampakan perempuan bergaun putih & Batu Tumpuk.",
+  "fictional_protagonist": "Wawan (pemancing malam dari Kepanjen)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Tepian bendungan gelap Karangkates, air Brantas berkilau redup di bawah bulan.",
+      "text": "Para pemancing malam di Waduk Karangkates punya satu kode diam: kalau ada perempuan berdiri sendirian di pinggir beton bendungan, gulung pancingmu dan pulang."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Siluet gaun putih tipis berdiri jauh di tepi bendungan berkabut.",
+      "text": "Di balik megahnya bendungan tua aliran Sungai Brantas itu, tersimpan banyak cerita kelam masa lalu dan mitos Batu Tumpuk yang tak pernah berani digeser siapa pun."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "CAK TONO",
+      "pause_after_sec": 0.6,
+      "visual_note": "Pemancing senior mengingatkan Wawan di warung pinggir waduk.",
+      "text": "Wan, lek mancing bengi ning cedhak watu tumpuk, pancingmu ojo mbok tinggal turu. Lan lek ono wong wedok takon jam, ojo dijawab."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Wawan memancing sendirian di tepi air hingga lewat tengah malam.",
+      "text": "Karena ikan sedang ramai, Wawan lupa waktu sampai jam satu malam. Ia duduk sendirian di pinggir air sambil menyalakan rokok terakhirnya."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Pelampung pancing ditarik keras ke dasar, lalu air mendadak hening. Hening 1.1 dtk.",
+      "text": "Tiba-tiba senar pancingnya ditarik berat ke bawah air. Bukan seperti tarikan ikan... melainkan seperti ada tangan yang memegang ujung kailnya."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Sosok perempuan bergaun putih basah berdiri di samping beton bendungan.",
+      "text": "Dari arah jalan beton di sampingnya, terdengar suara lembut bertanya pelan: Mas, sekarang sudah jam berapa? Saat Wawan menoleh, ujung gaun putihnya meneteskan air waduk."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Wawan memotong senar pancing dan berlari ke motornya tanpa menoleh.",
+      "text": "Wawan langsung memotong senar pancingnya dan lari menuju motor. Di belakangnya, terdengar suara air terbelah pelan... seolah sosok itu kembali masuk ke dalam waduk."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "CAK TONO",
+      "pause_after_sec": 1.2,
+      "visual_note": "Esok paginya Cak Tono menemukan joran Wawan tersangkut tepat di atas Batu Tumpuk.",
+      "text": "Untung ora mbok jawab jam piro, Wan. Wong ning ngisor banyu kono pancen ora tau ngerti dina wis ganti."
+    }
+  ]
+}

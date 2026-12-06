@@ -1,0 +1,114 @@
+{
+  "episode_number": 3,
+  "slug": "ep03_malang_coban_rondo",
+  "region": "Malang",
+  "title": "KABUT SORE DI COBAN RONDO",
+  "subtitle_tag": "TAHAYUL MALANG · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Legenda Dewi Anjarwati di Coban Rondo Batu Malang & mitos pasangan kekasih yang datang akan putus/terpisah.",
+  "fictional_protagonist": "Dimas & Tari (pasangan muda dari Malang)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Air mengalir berkabut dingin di lembah batu, kabut turun cepat menjelang maghrib.",
+      "text": "Orang Malang lama selalu mengingatkan satu hal tentang Coban Rondo: jangan pernah membawa orang yang paling kau cintai ke sana saat kabut turun."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_perempuan_kebaya",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Siluet perempuan berkebaya berdiri sendiri di balik kabut tebing.",
+      "text": "Konon di balik gemuruh air terjunnya, masih tersisa duka Dewi Anjarwati yang kehilangan suaminya sesaat setelah menikah. Sejak itu, tempat ini tak suka melihat dua orang pulang bersama."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "BU WARUNG",
+      "pause_after_sec": 0.6,
+      "visual_note": "Ibu pemilik warung kopi tua di pinggir jalur mengingatkan saat senja.",
+      "text": "Nduk, Mas, wis arep surup. Lek pacaran ojo suwe-suwe ning cedhak banyu, engko muleh-muleh atine dadi adoh."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Dimas dan Tari tertawa pelan dan tetap melangkah mendekati batu licin tepi air.",
+      "text": "Dimas cuma tersenyum menganggapnya tahayul lama. Ia tetap menggenggam tangan Tari menyusuri jalan setapak yang mulai sepi."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Kabut putih tebal mendadak menyapu jalan setapak, suara air terdengar seperti tangisan.",
+      "text": "Tiba-tiba kabut putih turun menutupi pandangan. Dalam sedetik, genggaman tangan Tari terasa dingin sekali... lalu kosong."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Sosok perempuan berkebaya berdiri memunggungi Dimas di tengah kabut.",
+      "text": "Dimas memanggil nama Tari berkali-kali. Di depannya memang ada siluet perempuan berdiri diam, tapi saat menoleh... itu bukan wajah Tari."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Dimas menemukan Tari sudah duduk linglung di depan warung pinggir jalan.",
+      "text": "Tari ternyata sudah duduk linglung di depan warung sejak dua puluh menit lalu. Ia bersumpah Dimas-lah yang menyuruhnya pulang duluan."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_perempuan_kebaya",
+      "role": "dialogue",
+      "speaker": "TARI",
+      "pause_after_sec": 1.2,
+      "visual_note": "Siluet perempuan sendirian di tepi air berkabut saat malam benar-benar jatuh.",
+      "text": "Lha terus... tangan siapa yang tadi kugenggam sepanjang jalan keluar dari kabut, Mas?"
+    }
+  ]
+}

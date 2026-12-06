@@ -1,0 +1,114 @@
+{
+  "episode_number": 20,
+  "slug": "ep20_ponorogo_alas_kedu",
+  "region": "Ponorogo",
+  "title": "DISEMBUNYIKAN DI ALAS KEDU",
+  "subtitle_tag": "TAHAYUL PONOROGO · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Urban legend hutan perbatasan Ponorogo (Watu Dakon / Alas Kedu): orang hilang disembunyikan penunggu hutan (genderuwo).",
+  "fictional_protagonist": "Sutar (pencari kayu & getah di pinggir hutan Ponorogo)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Hutan lebat perbatasan Ponorogo tertutup kabut sore menjelang maghrib.",
+      "text": "Di desa pinggir hutan Ponorogo, warga percaya kalau seseorang hilang di hutan bukan selalu karena tersesat... tapi karena sedang disembunyikan."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan tinggi besar berdiri diam di balik batang pohon besar.",
+      "text": "Orang tua sering bercerita tentang penunggu hutan yang bisa meniru suara keluarga kita sendiri, lalu membawa korbannya duduk di balik pohon besar yang tak terlihat oleh pencari."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_perempuan_kebaya",
+      "role": "dialogue",
+      "speaker": "ISTRI SUTAR",
+      "pause_after_sec": 0.6,
+      "visual_note": "Istri Sutar berpesan di teras rumah sebelum suaminya berangkat ke hutan.",
+      "text": "Pak, ojo mulih kesoren. Lek krungu suoro wong nyeluk ning njero alas, pastike dhisik raine ketok cetho."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Sutar mendengar suara persis istrinya memanggil dari balik rumpun bambu saat maghrib.",
+      "text": "Menjelang maghrib, Sutar mendengar suara istrinya memanggil lembut dari balik rumpun bambu. Mengira istrinya menyusul membawa bekal, ia langsung melangkah masuk."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Bau singkong bakar menyengat tiba-tiba muncul di tengah hutan sunyi. Hening 1.1 dtk.",
+      "text": "Makin jauh ia berjalan, bau singkong bakar hangat mendadak menyengat hidung. Padahal di tengah hutan itu tidak ada satu pun rumah warga."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Sosok di depan menoleh: bukan istrinya, melainkan bayangan besar berbulu gelap.",
+      "text": "Saat sosok di depannya menoleh, dada Sutar langsung sesak. Itu bukan istrinya... melainkan sosok hitam besar yang berdiri diam di bawah pohon beringin."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_mbah_lentera",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Warga kampung datang membawa kentongan & obor melintas tepat di depan Sutar yang tak bisa bersuara.",
+      "text": "Yang paling mengerikan: ia bisa melihat obor warga kampung berjalan mencarinya cuma lima meter di depan... tapi sekeras apa pun ia berteriak, tak satu pun dari mereka mendengar."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "TETUA DESA",
+      "pause_after_sec": 1.2,
+      "visual_note": "Sutar baru ditemukan setelah warga memukul kentongan bambu dan membaca doa di bawah beringin.",
+      "text": "Kowe mau mung lungguh ning ngisor wit iku, Tar. Ning mripatmu kowe bengok-bengok... ning mripate warga, kowe ora ketok."
+    }
+  ]
+}

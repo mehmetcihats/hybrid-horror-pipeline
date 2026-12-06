@@ -1,0 +1,114 @@
+{
+  "episode_number": 14,
+  "slug": "ep14_bondowoso_pesanggrahan_tua",
+  "region": "Bondowoso",
+  "title": "PESTA TANPA TAMU DI BONDOWOSO",
+  "subtitle_tag": "TAHAYUL BONDOWOSO · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Urban legend Pesanggrahan kolonial era 1930-an di Bondowoso: suara musik dansa & percakapan di ruangan gelap kosong.",
+  "fictional_protagonist": "Surya (tukang kebun harian yang menginap di paviliun belakang)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_kamboja_organik",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Gedung pesanggrahan kolonial tua Bondowoso dengan jendela kaca tinggi gelap.",
+      "text": "Di lereng dingin Bondowoso, berdiri pesanggrahan tua peninggalan tahun tiga puluhan. Lampu ruang tengahnya selalu dimatikan... tapi malam-malam tertentu terdengar ramai."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_perempuan_kebaya",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan tamu kolonial samar di balik tirai jendela tinggi.",
+      "text": "Warga sekitar sering bercerita tentang suara piringan hitam tua dan obrolan bahasa asing dari ruang dansa yang pintunya sudah dikunci sejak sore."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK MANDOR",
+      "pause_after_sec": 0.6,
+      "visual_note": "Mandor tua menyerahkan kunci paviliun belakang kepada Surya.",
+      "text": "Ya, tugasmu mung ngresiki taman esuk. Bengi-bengi lek krungu suara musik seko ruang tengah, anggap ae angin gunung. Ojo diintip."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Surya penasaran dan melangkah ke beranda mengintip lewat celah jendela ruang tengah.",
+      "text": "Pukul sebelas malam, alunan biola tua terdengar sangat jelas. Surya mengira ada tamu penting yang datang diam-diam, lalu ia mendekat dan mengintip lewat celah jendela."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Musik biola tiba-tiba terhenti seperti jarum piringan hitam digores. Hening 1.1 dtk.",
+      "text": "Ruangan di dalam gelap gulita dan kursi-kursinya masih tertutup kain putih. Tapi begitu wajah Surya menempel di kaca... musik itu langsung berhenti."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Tepat di balik kaca di hadapannya, muncul bayangan perempuan berdiri menatap balik.",
+      "text": "Dari sudut ruangan yang gelap, sebuah bayangan meluncur pelan tanpa suara langkah... hingga berdiri tepat sejengkal di balik kaca di depan matanya."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Surya lari ke paviliun belakang dan mengunci pintu, tapi ketukan pelan mengikuti.",
+      "text": "Surya langsung lari masuk paviliun dan mengunci pintu. Sepanjang malam hingga azan subuh, terdengar suara sepatu hak kecil berjalan pelan mengelilingi teras kamarnya."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK MANDOR",
+      "pause_after_sec": 1.2,
+      "visual_note": "Paginya Pak Mandor melihat kaca ruang tengah berembun dari sisi dalam.",
+      "text": "Wis tak omongi ojo diintip, Ya. Wong-wong ning njero kono ora seneng pestane diganggu wong sing isih urip."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "episode_number": 17,
+  "slug": "ep17_trenggalek_kali_bagong",
+  "region": "Trenggalek",
+  "title": "PENUNGGU PUTIH KALI BAGONG",
+  "subtitle_tag": "TAHAYUL TRENGGALEK · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Legenda Menak Sopal & siluman buaya putih Sungai Bagong Trenggalek serta larangan merusak/melanggar adat sungai.",
+  "fictional_protagonist": "Parman (penjala ikan malam di aliran Sungai Bagong)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Aliran gelap Sungai Bagong di malam hari dengan kabut rendah di permukaan air.",
+      "text": "Di Trenggalek, setiap warga tahu Sungai Bagong bukan sekadar aliran air biasa. Di lubuk terdalamnya, ada kisah lama yang belum pernah dilupakan."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan riak air besar membelah sungai di bawah sinar bulan.",
+      "text": "Sejak legenda Menak Sopal membangun bendungan yang dulu dijaga buaya putih, warga memegang pantangan untuk tidak serakah atau menebar jala di titik keramat saat maghrib."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH WIRYO",
+      "pause_after_sec": 0.6,
+      "visual_note": "Sesepuh desa di tepi sungai mengingatkan Parman yang membawa jala.",
+      "text": "Man, lek njala iwak ojo nganti mlebu lubuk kulon pas surup. Bageane kono wis ono sing njogo ket jaman biyen."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Parman tetap menebar jala di lubuk barat yang tenang saat hari mulai gelap.",
+      "text": "Karena seharian hasilnya kosong, Parman nekat melangkah ke lubuk barat tepat saat azan maghrib baru selesai. Air di sana tenang sekali, terlalu tenang."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Jala yang ditariknya terasa luar biasa berat lalu muncul riak putih panjang.",
+      "text": "Saat menarik tali jala, bebannya mendadak berat sekali seperti menarik batang kayu besar. Tapi ketika hampir sampai tepi, batang kayu itu... bergerak sendiri."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Di permukaan air gelap, dua titik mata pucat tenang menatap lurus ke arah Parman.",
+      "text": "Air sungai terbelah pelan. Dari balik jala yang sobek, muncul punggung pucat panjang dengan dua mata tenang yang menatap lurus ke arah kakinya."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Parman melepaskan jalanya dan mundur merangkak naik ke tanggul desa.",
+      "text": "Parman langsung melepaskan tali jala dan mundur naik ke tanggul sambil berucap amit-amit berkali-kali. Riak putih itu perlahan tenggelam tanpa mengejarnya."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH WIRYO",
+      "pause_after_sec": 1.2,
+      "visual_note": "Esok paginya jala Parman ditemukan terlipat rapi di atas batu pinggir tanggul.",
+      "text": "Kowe isih slamet, Man. Dheweke mung ngelingke: kali iki nguripi wong sak desa, ojo dirusak karo rasa srakah."
+    }
+  ]
+}

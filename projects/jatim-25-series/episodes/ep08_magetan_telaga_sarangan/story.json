@@ -1,0 +1,114 @@
+{
+  "episode_number": 8,
+  "slug": "ep08_magetan_telaga_sarangan",
+  "region": "Magetan",
+  "title": "JANJI DI TEPI TELAGA SARANGAN",
+  "subtitle_tag": "TAHAYUL MAGETAN · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Legenda Kyai–Nyai Pasir di Telaga Sarangan Magetan & mitos pasangan pacaran akan putus serta pantangan pulau tengah.",
+  "fictional_protagonist": "Bagas (anak pemilik perahu di tepi Telaga Sarangan)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_kamboja_organik",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Permukaan telaga gelap di lereng Lawu, kabut tipis melayang di atas air.",
+      "text": "Di kaki Gunung Lawu, Magetan, orang-orang tua selalu bilang: Telaga Sarangan itu indah di siang hari, tapi airnya menyimpan ingatan tua saat gelap tiba."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Siluet pulau kecil di tengah telaga berkabut di bawah bulan.",
+      "text": "Konon telaga ini lahir dari legenda Kyai dan Nyai Pasir yang berubah menjadi naga penunggu air. Sejak lama beredar pantangan bagi pasangan maupun siapa pun yang lancang mendekati pulau tengah saat malam."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "BAPAK BAGAS",
+      "pause_after_sec": 0.6,
+      "visual_note": "Bapak pemilik perahu menasihati Bagas di dermaga kayu.",
+      "text": "Gas, sak-seneng-senenge tamu nawar larang, lek wis liwat maghrib ojo tau ngeterke perahu ngubengi pulo tengah."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Bagas mendayung pelan di tepi air gelap karena bayaran besar dari dua tamu misterius.",
+      "text": "Malam itu datang dua tamu berjaket gelap menawarkan bayaran tiga kali lipat hanya untuk berkeliling sebentar. Demi uang kuliah adiknya, Bagas mengiyakan."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Air telaga mendadak tenang seperti kaca hitam, ada riak besar melingkari perahu. Hening 1.1 dtk.",
+      "text": "Tepat di dekat pulau tengah, mesin perahunya mendadak mati. Air di sekitar perahu tiba-tiba berputar pelan... seperti sesuatu yang sangat panjang sedang melintas di bawah lunas."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_putih_kabut",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Dua tamu di perahu diam kaku, bayangan mereka tidak memantul di air gelap.",
+      "text": "Bagas menoleh ke belakang hendak meminta maaf pada dua tamunya. Tapi di permukaan air yang jernih kena sinar bulan... perahunya tampak kosong. Hanya ada bayangan dirinya sendiri."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jembatan_sungai_brantas",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Bagas mendayung sekuat tenaga kembali ke dermaga berkabut.",
+      "text": "Tanpa berani melihat ke belakang lagi, Bagas mendayung sekuat tenaga sampai perahu menabrak dermaga. Saat ia turun, kedua penumpang itu sudah lenyap tanpa suara."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "BAPAK BAGAS",
+      "pause_after_sec": 1.2,
+      "visual_note": "Bapaknya membuka genggaman tangan Bagas: uang kertas tadi basah bau lumut tua.",
+      "text": "Kowe mau dudu ngeterke tamu wisata, Gas... kowe lagi diuji karo sing njogo telaga iki."
+    }
+  ]
+}

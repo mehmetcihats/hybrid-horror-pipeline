@@ -1,0 +1,114 @@
+{
+  "episode_number": 10,
+  "slug": "ep10_pasuruan_alas_lali_jiwo",
+  "region": "Pasuruan",
+  "title": "PASAR YANG HILANG DI LALI JIWO",
+  "subtitle_tag": "TAHAYUL PASURUAN · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos Alas Lali Jiwo & Pasar Setan di lereng Gunung Arjuno Pasuruan: suara keramaian pasar di tengah hutan berkabut.",
+  "fictional_protagonist": "Slamet (pencari rumput ternak dari desa lereng Arjuno)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Hutan lereng Gunung Arjuno tertutup kabut tebal sore menjelang malam.",
+      "text": "Di lereng Gunung Arjuno, ada hutan yang namanya saja sudah jadi peringatan: Alas Lali Jiwo... hutan tempat orang bisa lupa jalan pulang dan lupa siapa dirinya."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Cahaya obor samar-samar jauh di balik pepohonan berkabut.",
+      "text": "Warga sekitar percaya di balik kabut Arjuno ada pasar gaib yang hanya terdengar saat seseorang mulai tersesat. Kalau ada yang menawari dagangan, jangan pernah menjawab."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH PAINO",
+      "pause_after_sec": 0.6,
+      "visual_note": "Mbah Paino mengingatkan Slamet sebelum naik mencari rumput.",
+      "text": "Met, lek kabut mudhun cepet, langsung mulih. Ojo melu-melu yen krungu rame-rame koyok pasar ning tengah alas."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Slamet masuk lebih dalam mengejar rumput hijau sampai kabut menutup jalan setapak.",
+      "text": "Sore itu rumput di bawah tipis, jadi Slamet naik terlalu jauh. Tak sadar hari sudah gelap, dan jalan setapak di depannya mendadak hilang ditelan kabut."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Sayup-sayup terdengar suara riuh tawar-menawar dan kelinting lonceng di tengah hutan sunyi.",
+      "text": "Di tengah hutan yang harusnya sepi total, telinganya justru mendengar suara ratusan orang menawar dagangan... lengkap dengan bau gorengan hangat dan kemenyan."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pendakian_kabut_gunung",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_kuluk_patih",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Bayangan banyak orang berjajar di balik kabut, satu sosok melambai pelan.",
+      "text": "Sebuah suara parau memanggil dari balik kabut: Monggo mampir, Mas, mau beli apa? Slamet teringat pesan Mbah Paino dan langsung menutup mulutnya rapat-rapat."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Slamet membalik bajunya sambil berdoa dan berjalan lurus keluar dari kabut.",
+      "text": "Ia membalik jaketnya seperti ajaran orang tua dulu, lalu melangkah lurus tanpa menoleh. Dalam lima menit, suara pasar lenyap dan lampu kampung akhirnya terlihat."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH PAINO",
+      "pause_after_sec": 1.2,
+      "visual_note": "Mbah Paino menatap jam dinding tua di rumah: Slamet baru pulang setelah dua malam hilang.",
+      "text": "Kowe rumongso mung sak jam ning ndhuwur, Met? Kampung iki wis nggoleki kowe rong bengi."
+    }
+  ]
+}

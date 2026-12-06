@@ -1,9 +1,14 @@
 output/
+**/output/
 audio/
 work/
 **/work/
 .pydeps/
 **/plate_*/
+**/shared_3d/
+**/demo_horror2_*/
+**/assets_2d/
+**/patched_v2_markers/
 *.mp4
 *.mp3
 *.wav

@@ -1,0 +1,114 @@
+{
+  "episode_number": 18,
+  "slug": "ep18_pacitan_goa_tabuhan",
+  "region": "Pacitan",
+  "title": "GAMELAN YANG TAK DITABUH",
+  "subtitle_tag": "TAHAYUL PACITAN · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos Goa Tabuhan Pacitan: stalaktit yang berbunyi seperti gamelan & konon sering berbunyi sendiri malam hari.",
+  "fictional_protagonist": "Danu (pemuda desa yang iseng menabuh batu gua menjelang gelap)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Ruang gelap berbatu seperti mulut gua dengan cahaya redup dan kabut lembap.",
+      "text": "Pacitan dijuluki kota seribu gua. Tapi ada satu gua yang kata warga, gamelannya tetap berbunyi meski tak ada satu pun manusia di dalam."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Stalaktit/pilar batu dalam remang cahaya hangat.",
+      "text": "Namanya Goa Tabuhan. Batu-batu purbanya memang bisa mengeluarkan nada seperti gamelan Jawa. Konon saat malam hari, penghuni tak kasat mata di sana sering ikut menabuhnya."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK KUNCEN",
+      "pause_after_sec": 0.6,
+      "visual_note": "Penjaga gua menutup gerbang sore hari sambil berpesan kepada Danu.",
+      "text": "Nu, lek wis sore ojo nabuh watu sembarangan. Opo maneh karo guyonan. Engko lek disauri seko njero, kowe sing bingung."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Danu menyelinap sebentar ke mulut gua sore menjelang maghrib dan memukul batu tiga kali.",
+      "text": "Penasaran dengan cerita itu, Danu memukul salah satu batu besar tiga kali dengan nada asal tepat saat matahari hampir tenggelam, lalu tertawa kecil."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Gema pukulan hilang... lalu dari kedalaman gua yang gelap terdengar balasan irama sempurna.",
+      "text": "Harusnya cuma gema biasa. Tapi lima detik setelah sunyi... dari lorong paling dalam yang gelap total, terdengar balasan tabuhan gamelan lengkap yang ritmenya pelan dan rapi."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_kuluk_patih",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Bayangan banyak sosok duduk bersila samar di kedalaman gua gelap.",
+      "text": "Senter Danu menyorot ke dalam. Tidak ada orang di sana... tapi dinding batu memantulkan bayangan seolah ada sekelompok penabuh sedang duduk bersila menghadapnya."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Danu berlari keluar gua ke jalan desa, irama gamelan masih terdengar sampai tikungan.",
+      "text": "Danu lari terbirit-birit keluar mulut gua. Anehnya, sampai ia tiba di teras rumahnya sendiri, suara nada batu yang pelan itu masih terngiang di telinganya."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "PAK KUNCEN",
+      "pause_after_sec": 1.2,
+      "visual_note": "Pak Kuncen menatap ke arah bukit kapur Pacitan di bawah bulan.",
+      "text": "Watu ning gua iku umure atusan taun, Nu. Sing mbok tabuh mau dudu mung batu... tapi lawang tamu sing ora kudu mbok ketok."
+    }
+  ]
+}

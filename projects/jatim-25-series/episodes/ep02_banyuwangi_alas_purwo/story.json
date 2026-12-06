@@ -1,0 +1,114 @@
+{
+  "episode_number": 2,
+  "slug": "ep02_banyuwangi_alas_purwo",
+  "region": "Banyuwangi",
+  "title": "SATU RANTING DARI ALAS PURWO",
+  "subtitle_tag": "TAHAYUL BANYUWANGI · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Pantangan mutlak Alas Purwo Banyuwangi: dilarang mengambil benda apa pun (batu, kayu, daun) dari dalam hutan.",
+  "fictional_protagonist": "Seno (pencari kayu bakar dari desa pinggir hutan)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Koridor hutan purba berkabut tebal, sinar bulan menembus sela pepohonan tinggi.",
+      "text": "Di ujung timur Jawa, ada aturan paling tua di Alas Purwo: masuklah dengan tangan kosong, dan pulanglah juga dengan tangan kosong."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Bayangan pohon beringin besar & kabut merayap di tanah hutan.",
+      "text": "Warga percaya Alas Purwo bukan hutan biasa, melainkan gerbang kerajaan gaib. Sekecil apa pun kayu atau batu yang kau bawa keluar, pemiliknya akan menagih."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH KARSAN",
+      "pause_after_sec": 0.6,
+      "visual_note": "Mbah Karsan duduk di teras limasan dengan lampu teplok, memperingatkan Seno.",
+      "text": "No, meski cuma sepotong kayu jatuh di pinggir jalan, ojo mbok gawa mulih. Ning kono kabeh ana sing nduwe."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Seno memungut sepotong kayu hitam wangi berbentuk aneh di tanah lembap.",
+      "text": "Seno cuma buruh kayu kecil. Saat menemukan sepotong kayu hitam berbau harum di dekat akar beringin, ia menyelipkannya diam-diam ke dalam karung."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Malam hari di teras rumah Seno, kabut masuk ke halaman, terdengar gamelan samar. Hening 1.1 dtk.",
+      "text": "Tengah malam, halaman rumahnya mendadak dingin seperti hutan. Lalu dari arah dapur, kayu di dalam karung itu bergetar sendiri."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_kuluk_patih",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Di luar jendela/jalan depan rumah, bayangan tinggi berdiri menunggu di bawah lampu redup.",
+      "text": "Seno mengintip lewat celah papan. Di depan pagar, berdiri tiga sosok tinggi diam menatap rumahnya, seolah menunggu pintunya dibuka."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "hutan_jati_berkabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Seno berlari mengembalikan kayu ke pinggir hutan, kabut menutup di belakangnya.",
+      "text": "Dengan tangan gemetar ia berlari mengembalikan kayu itu ke pinggir hutan. Begitu kayu diletakkan, suara gamelan halus langsung berhenti."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MBAH KARSAN",
+      "pause_after_sec": 1.2,
+      "visual_note": "Close-up tanah depan rumah Seno: ada jejak kaki besar mengarah masuk ke teras.",
+      "text": "Kayune wis mbok balikke, No... tapi sing ngetutke teko omahmu durung mesthi gelem mulih."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "episode_number": 24,
+  "slug": "ep24_jatim_manten_tebu",
+  "region": "Kediri & Jember",
+  "title": "MALAM MANTEN TEBU DI PABRIK TUA",
+  "subtitle_tag": "TAHAYUL KEDIRI & JEMBER · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Tradisi Manten Tebu pabrik gula Jawa Timur & mitos mesin giling berbunyi sendiri + larangan bersiul di lorong ketel.",
+  "fictional_protagonist": "Eko (pekerja musiman baru di pabrik gula kolonial tua)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_bambu_rimbun",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Cerobong dan lorong bata pabrik gula kolonial tua Jawa Timur dalam kabut malam.",
+      "text": "Di banyak pabrik gula tua Jawa Timur, mesin giling tidak pernah dinyalakan sebelum tradisi Manten Tebu selesai. Dan ada satu pantangan bagi pekerja malam di dalamnya."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Rel lori tua dan jendela besi tinggi memantulkan cahaya bulan.",
+      "text": "Manten Tebu sebenarnya adalah doa syukur panen. Tapi di bangunan peninggalan seratus tahun lebih itu, pekerja lama selalu melarang siapa pun bersiul atau bergurau di dekat ruang ketel saat pabrik sedang mati."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MANDOR LAMA",
+      "pause_after_sec": 0.6,
+      "visual_note": "Mandor pabrik gula memperingatkan Eko sebelum shift jaga malam.",
+      "text": "Ko, bengi iki mesin durung giling. Lek patroli ning lorong ketel, ojo singsot. Bangunan tuwo iki gampang nyaut."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Eko berjalan sendiri di lorong ketel sambil bersiul pelan untuk mengusir sepi.",
+      "text": "Karena lorong baja itu terlalu sunyi dan gelap, Eko tanpa sadar mulai bersiul pelan sambil mengetuk-ngetuk pipa besi dengan senternya."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Siulannya dibalas siulan persis sama dari atas balkon besi, lalu mesin tua berderit keras.",
+      "text": "Saat siulannya berhenti, dari atas balkon besi yang gelap terdengar balasan siulan dengan nada yang persis sama. Lalu roda besi raksasa di depannya berderit pelan."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_perempuan_kebaya",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Di ujung lorong rel lori, berdiri bayangan perempuan berkebaya tua menghadap ke arah mesin.",
+      "text": "Di ujung lorong rel lori, lampu kuning berkedip-kedip. Di bawahnya berdiri siluet perempuan berkebaya lawas yang menoleh pelan ke arah Eko... lalu menghilang di balik uap dingin."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sopir_pekerja",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Eko lari keluar menuju pos gerbang pabrik sambil memegangi dadanya.",
+      "text": "Eko langsung berlari keluar menuju pos depan. Suara derit mesin giling tua yang tadi terdengar keras... langsung berhenti begitu ia melewati pintu besi."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "pabrik_gula_lorong_tua",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "MANDOR LAMA",
+      "pause_after_sec": 1.2,
+      "visual_note": "Mandor tua melihat sekering utama ruang ketel yang masih dicabut sejak bulan lalu.",
+      "text": "Listrike wis dicabut ket sasi wingi, Ko. Sing muter roda ning njero mau dudu mesin... tapi sing melu mbangun pabrik iki satus taun kepungkur."
+    }
+  ]
+}

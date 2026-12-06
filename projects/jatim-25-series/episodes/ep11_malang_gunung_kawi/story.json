@@ -1,0 +1,114 @@
+{
+  "episode_number": 11,
+  "slug": "ep11_malang_gunung_kawi",
+  "region": "Malang",
+  "title": "DAUN DEWANDARU YANG JATUH",
+  "subtitle_tag": "TAHAYUL MALANG · JAWA TIMUR",
+  "brand_name": "GELAP GULITA",
+  "handle": "@gelapgulitaw",
+  "real_folklore_basis": "Mitos pohon keramat Dewandaru & kisah tahayul pesugihan di Gunung Kawi Malang beserta risikonya.",
+  "fictional_protagonist": "Harun (pedagang kecil yang terlilit utang)",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "shots": [
+    {
+      "id": 1,
+      "beat": "Hook",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "frame_beringin_akar",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.6,
+      "visual_note": "Pohon besar berkabut di samping pesarean tua Gunung Kawi malam hari.",
+      "text": "Banyak orang datang ke Gunung Kawi membawa doa tulus... tapi sebagian datang tengah malam sambil menyimpan niat yang seharusnya tidak pernah diucapkan."
+    },
+    {
+      "id": 2,
+      "beat": "Lore",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.5,
+      "visual_note": "Cahaya lampu minyak menerangi dinding kayu tua dan bayangan ranting pohon.",
+      "text": "Di masyarakat kecil beredar cerita turun-temurun tentang pohon keramat yang daunnya dipercaya membawa rezeki. Tapi orang tua selalu mengingatkan: apa yang diminta dengan jalan sesat, selalu meminta bayaran setimpal."
+    },
+    {
+      "id": 3,
+      "beat": "Larangan",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "JURU KUNCI",
+      "pause_after_sec": 0.6,
+      "visual_note": "Juru kunci tua memperingatkan Harun sebelum duduk di pelataran malam.",
+      "text": "Le, niat ziarah iku donga marang Gusti. Ojo njaluk sugih cepet karo liyane... soale utang ning alam kono ora iso dibayar nganggo duwit."
+    },
+    {
+      "id": 4,
+      "beat": "Pelanggaran",
+      "location": "cungkup_makam_kabut",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.7,
+      "visual_note": "Harun duduk sendiri di bawah pohon gelap sambil berbisik putus asa soal utangnya.",
+      "text": "Karena warungnya hampir disita, Harun gelap mata. Tengah malam ia duduk sendirian di bawah bayangan pohon besar, berbisik rela menukar apa saja asal usahanya bangkit."
+    },
+    {
+      "id": 5,
+      "beat": "Pemicu",
+      "location": "tanah_ambang_closeup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "none",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 1.1,
+      "visual_note": "Sehelai daun jatuh tepat di pangkuannya meski tidak ada angin sama sekali.",
+      "text": "Angin malam sedang mati total. Tapi tepat setelah bisikannya selesai, sehelai daun jatuh lurus ke telapak tangannya... terasa dingin seperti besi."
+    },
+    {
+      "id": 6,
+      "beat": "Klimaks",
+      "location": "dalam_cungkup_pusara",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_sosok_tinggi_gelap",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.8,
+      "visual_note": "Bayangan gelap berdiri di belakang Harun sambil menunjuk ke arah foto keluarganya.",
+      "text": "Saat ia mendongak hendak mengucapkan terima kasih, di balik kabut berdiri sosok tinggi tanpa suara. Tangannya perlahan menunjuk dompet di saku Harun... tempat foto anak tunggalnya disimpan."
+    },
+    {
+      "id": 7,
+      "beat": "Teror",
+      "location": "jalan_desa_lampu_redup",
+      "mood": "kelir_cold_tension",
+      "actor_2d": "char_warga_pemuda",
+      "role": "narrator",
+      "speaker": "",
+      "pause_after_sec": 0.9,
+      "visual_note": "Harun melempar daun itu, tersadar, dan berlari turun sambil menangis istighfar.",
+      "text": "Seketika akal sehat Harun kembali. Ia menjatuhkan daun itu ke tanah, memohon ampun, lalu berlari turun meninggalkan pelataran tanpa menoleh lagi."
+    },
+    {
+      "id": 8,
+      "beat": "Twist",
+      "location": "teras_rumah_limasan",
+      "mood": "kelir_amber_moon",
+      "actor_2d": "char_mbah_lentera",
+      "role": "dialogue",
+      "speaker": "JURU KUNCI",
+      "pause_after_sec": 1.2,
+      "visual_note": "Juru kunci menyapu daun kering di pagi hari sambil menggeleng pelan.",
+      "text": "Rejeki sing halal iku alon tapi ayem, Le. Sing cepet teko ning petengan... biasane njaluk padhang uripmu dadi gantine."
+    }
+  ]
+}
