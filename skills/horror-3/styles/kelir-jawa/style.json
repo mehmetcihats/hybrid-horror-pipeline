@@ -1,0 +1,51 @@
+{
+  "slug": "kelir-jawa",
+  "name": "Kelir Jawa",
+  "language": "id",
+  "voices": {
+    "narrator": { "voice": "id-ID-ArdiNeural", "rate": "-11%", "pitch": "-6Hz", "fx": "highpass=f=75,lowshelf=g=3:f=160,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" },
+    "dialogue_male": { "voice": "id-ID-ArdiNeural", "rate": "-17%", "pitch": "-15Hz", "fx": "highpass=f=85,lowshelf=g=4:f=180,treble=g=-2,aecho=0.8:0.7:45:0.15,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" },
+    "dialogue_female": { "voice": "id-ID-GadisNeural", "rate": "-14%", "pitch": "-4Hz", "fx": "highpass=f=110,treble=g=-2,aecho=0.8:0.7:40:0.14,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" }
+  },
+  "female_speaker_keywords": ["BU ", "ISTRI", "TARI", "PUTRI", "MBAK", "NYAI", "IBU"],
+  "ambience": {
+    "drone_hz": [55.0, 82.4, 116.54],
+    "wind_gain": 0.14,
+    "crickets_gain": 0.015,
+    "duck_ratio": 5.0,
+    "duck_threshold": 0.03,
+    "bed_gain": 0.34
+  },
+  "subtitles": {
+    "font": "Georgia",
+    "size": 56,
+    "speaker_size": 32,
+    "narrator_ass_color": "&H00ECF3F6",
+    "dialogue_ass_color": "&H0084D6F8",
+    "speaker_ass_color": "&H0062B8E8",
+    "margin_v": 390,
+    "speaker_margin_v": 515,
+    "max_words": 5,
+    "min_phrase_sec": 0.70
+  },
+  "visual": {
+    "warm_stages": ["cungkup_makam_kabut", "dalam_cungkup_pusara", "pabrik_gula_lorong_tua", "teras_rumah_limasan"],
+    "cold_grade": "colorbalance=rs=-0.12:gs=-0.02:bs=0.16:rm=-0.08:bm=0.12,eq=brightness=-0.04:contrast=1.06",
+    "warm_grade": "colorbalance=rs=0.12:gs=0.04:bs=-0.12:rm=0.08:bm=-0.08,eq=contrast=1.04",
+    "base_grade": "",
+    "lamp_flicker_amp": 0.016,
+    "climax_dim_rate": 0.024,
+    "mist_speed": 28,
+    "mist_y": 1050,
+    "grain": 0
+  },
+  "beat_sfx_fallback": {
+    "Hook": ["wind_gust_chill.wav", 0.08, 0.30, -0.25],
+    "Konteks": ["kentongan_bamboo.wav", 0.22, 0.24, 0.35],
+    "Pelanggaran": ["door_creak.wav", 0.18, 0.44, -0.35],
+    "Pemicu": ["soil_drop_thud.wav", 0.52, 0.72, 0.15],
+    "Klimaks": ["deep_breath.wav", 0.38, 0.65, 0.25],
+    "Teror": ["wet_footsteps.wav", 0.12, 0.50, -0.30],
+    "Twist": ["distant_gong.wav", 0.68, 0.58, 0.0]
+  }
+}

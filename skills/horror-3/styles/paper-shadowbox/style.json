@@ -1,0 +1,51 @@
+{
+  "slug": "paper-shadowbox",
+  "name": "Paper Shadowbox",
+  "language": "en",
+  "voices": {
+    "narrator": { "voice": "en-GB-RyanNeural", "rate": "-11%", "pitch": "-4Hz", "fx": "highpass=f=80,lowshelf=g=2.5:f=150,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" },
+    "dialogue_male": { "voice": "en-GB-ThomasNeural", "rate": "-14%", "pitch": "-10Hz", "fx": "highpass=f=85,lowshelf=g=3:f=170,aecho=0.8:0.7:35:0.12,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" },
+    "dialogue_female": { "voice": "en-GB-SoniaNeural", "rate": "-12%", "pitch": "-3Hz", "fx": "highpass=f=105,aecho=0.8:0.7:35:0.12,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" }
+  },
+  "female_speaker_keywords": ["MRS", "MISS", "LADY", "MOTHER", "WIDOW", "BU ", "ISTRI", "PUTRI", "CLARA", "MARGARET"],
+  "ambience": {
+    "drone_hz": [65.41, 98.0, 130.81],
+    "wind_gain": 0.12,
+    "crickets_gain": 0.0,
+    "duck_ratio": 6.0,
+    "duck_threshold": 0.025,
+    "bed_gain": 0.30
+  },
+  "subtitles": {
+    "font": "Georgia",
+    "size": 54,
+    "speaker_size": 30,
+    "narrator_ass_color": "&H00E4EFF5",
+    "dialogue_ass_color": "&H0078CEF8",
+    "speaker_ass_color": "&H0064B8E4",
+    "margin_v": 390,
+    "speaker_margin_v": 510,
+    "max_words": 5,
+    "min_phrase_sec": 0.75
+  },
+  "visual": {
+    "warm_stages": ["uk_churchyard_gate", "uk_cottage_window", "uk_underground_crypt", "cungkup_makam_kabut", "teras_rumah_limasan"],
+    "cold_grade": "colorbalance=rs=-0.08:gs=0.0:bs=0.16:rm=-0.04:bm=0.10,eq=contrast=1.08:saturation=1.08",
+    "warm_grade": "colorbalance=rs=0.14:gs=0.05:bs=-0.08:rm=0.10:bm=-0.06,eq=contrast=1.07:saturation=1.10",
+    "base_grade": "eq=contrast=1.04:saturation=1.05",
+    "lamp_flicker_amp": 0.022,
+    "climax_dim_rate": 0.022,
+    "mist_speed": 22,
+    "mist_y": 1060,
+    "grain": 0
+  },
+  "beat_sfx_fallback": {
+    "Hook": ["paper_rustle.wav", 0.08, 0.36, -0.20],
+    "Setup": ["lantern_ignite.wav", 0.20, 0.32, 0.25],
+    "Crossing": ["door_creak.wav", 0.20, 0.40, -0.30],
+    "Trigger": ["wood_knock.wav", 0.50, 0.68, 0.20],
+    "Climax": ["heartbeat_dread.wav", 0.35, 0.66, 0.0],
+    "Flight": ["paper_rustle.wav", 0.14, 0.46, 0.35],
+    "Twist": ["church_bell.wav", 0.68, 0.56, 0.0]
+  }
+}

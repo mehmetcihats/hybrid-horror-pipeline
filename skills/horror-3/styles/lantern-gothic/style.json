@@ -1,0 +1,51 @@
+{
+  "slug": "lantern-gothic",
+  "name": "Lantern Gothic",
+  "language": "en",
+  "voices": {
+    "narrator": { "voice": "en-GB-RyanNeural", "rate": "-10%", "pitch": "-5Hz", "fx": "highpass=f=75,lowshelf=g=3:f=150,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" },
+    "dialogue_male": { "voice": "en-GB-ThomasNeural", "rate": "-14%", "pitch": "-12Hz", "fx": "highpass=f=85,lowshelf=g=4:f=170,treble=g=-2,aecho=0.8:0.7:45:0.15,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" },
+    "dialogue_female": { "voice": "en-GB-SoniaNeural", "rate": "-12%", "pitch": "-4Hz", "fx": "highpass=f=105,treble=g=-2,aecho=0.8:0.7:40:0.14,acompressor=threshold=-18dB:ratio=2.8:attack=5:release=80" }
+  },
+  "female_speaker_keywords": ["MRS", "MISS", "LADY", "MOTHER", "WIDOW", "ELIZABETH", "CLARA", "MARGARET", "AGNES", "HANNAH", "SARAH", "MARY"],
+  "ambience": {
+    "drone_hz": [49.0, 73.42, 110.0],
+    "wind_gain": 0.18,
+    "crickets_gain": 0.0,
+    "duck_ratio": 5.0,
+    "duck_threshold": 0.03,
+    "bed_gain": 0.34
+  },
+  "subtitles": {
+    "font": "Georgia",
+    "size": 54,
+    "speaker_size": 31,
+    "narrator_ass_color": "&H00F4F2EE",
+    "dialogue_ass_color": "&H007CCEF4",
+    "speaker_ass_color": "&H005EB4E2",
+    "margin_v": 390,
+    "speaker_margin_v": 512,
+    "max_words": 5,
+    "min_phrase_sec": 0.70
+  },
+  "visual": {
+    "warm_stages": ["uk_churchyard_gate", "uk_cottage_window", "uk_underground_crypt", "uk_threshold_closeup"],
+    "cold_grade": "colorbalance=rs=-0.10:gs=-0.02:bs=0.14:rm=-0.06:bm=0.10,eq=brightness=-0.04:contrast=1.07",
+    "warm_grade": "colorbalance=rs=0.10:gs=0.03:bs=-0.10:rm=0.06:bm=-0.06,eq=contrast=1.05",
+    "base_grade": "",
+    "lamp_flicker_amp": 0.018,
+    "climax_dim_rate": 0.024,
+    "mist_speed": 26,
+    "mist_y": 1050,
+    "grain": 0
+  },
+  "beat_sfx_fallback": {
+    "Hook": ["wind_gust_chill.wav", 0.08, 0.32, -0.25],
+    "Setup": ["lantern_ignite.wav", 0.18, 0.28, 0.30],
+    "Crossing": ["door_creak.wav", 0.20, 0.44, -0.35],
+    "Trigger": ["wood_knock.wav", 0.50, 0.70, 0.20],
+    "Climax": ["deep_breath.wav", 0.38, 0.64, 0.25],
+    "Flight": ["wet_footsteps.wav", 0.14, 0.50, -0.30],
+    "Twist": ["church_bell.wav", 0.66, 0.62, 0.0]
+  }
+}

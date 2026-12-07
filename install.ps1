@@ -8,5 +8,5 @@ Copy-Item -Path (Join-Path $srcDir "plugin.json") -Destination $destDir -Force
 Copy-Item -Path (Join-Path $srcDir "README.md") -Destination $destDir -Force
 Copy-Item -Path (Join-Path $srcDir "skills") -Destination $destDir -Recurse -Force
 
-Write-Output "Installed Antigravity plugin to: $destDir"
-Write-Output "Skill 'hybrid-horror-pipeline' is now active globally across all workspaces & accounts on this machine!"
+Write-Output "Installed Antigravity plugin v3.0.0 to: $destDir"
+Write-Output "Skills active globally: hybrid-horror-pipeline, horror-1, horror-2, horror-3"

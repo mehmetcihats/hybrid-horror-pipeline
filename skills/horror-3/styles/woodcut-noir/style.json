@@ -1,0 +1,51 @@
+{
+  "slug": "woodcut-noir",
+  "name": "Woodcut Noir",
+  "language": "en",
+  "voices": {
+    "narrator": { "voice": "en-GB-RyanNeural", "rate": "-12%", "pitch": "-7Hz", "fx": "highpass=f=70,lowshelf=g=4:f=140,acompressor=threshold=-18dB:ratio=3.0:attack=5:release=80" },
+    "dialogue_male": { "voice": "en-GB-ThomasNeural", "rate": "-16%", "pitch": "-14Hz", "fx": "highpass=f=80,lowshelf=g=4:f=160,treble=g=-3,aecho=0.8:0.7:50:0.18,acompressor=threshold=-18dB:ratio=3.0:attack=5:release=80" },
+    "dialogue_female": { "voice": "en-GB-SoniaNeural", "rate": "-13%", "pitch": "-5Hz", "fx": "highpass=f=100,treble=g=-2,aecho=0.8:0.7:45:0.16,acompressor=threshold=-18dB:ratio=3.0:attack=5:release=80" }
+  },
+  "female_speaker_keywords": ["MRS", "MISS", "LADY", "MOTHER", "WIDOW", "BU ", "ISTRI", "PUTRI"],
+  "ambience": {
+    "drone_hz": [44.0, 65.93, 98.78],
+    "wind_gain": 0.15,
+    "crickets_gain": 0.0,
+    "duck_ratio": 5.5,
+    "duck_threshold": 0.03,
+    "bed_gain": 0.34
+  },
+  "subtitles": {
+    "font": "Georgia",
+    "size": 56,
+    "speaker_size": 32,
+    "narrator_ass_color": "&H00E0ECF2",
+    "dialogue_ass_color": "&H006E98E8",
+    "speaker_ass_color": "&H005882D4",
+    "margin_v": 390,
+    "speaker_margin_v": 515,
+    "max_words": 5,
+    "min_phrase_sec": 0.75
+  },
+  "visual": {
+    "warm_stages": ["uk_churchyard_gate", "uk_cottage_window", "uk_underground_crypt", "cungkup_makam_kabut", "dalam_cungkup_pusara"],
+    "cold_grade": "eq=saturation=0.22:contrast=1.22:brightness=-0.05,colorbalance=rs=-0.04:bs=0.06",
+    "warm_grade": "eq=saturation=0.32:contrast=1.20:brightness=-0.03,colorbalance=rs=0.08:gs=0.02:bs=-0.06",
+    "base_grade": "eq=saturation=0.26:contrast=1.20:brightness=-0.04",
+    "lamp_flicker_amp": 0.012,
+    "climax_dim_rate": 0.028,
+    "mist_speed": 20,
+    "mist_y": 1065,
+    "grain": 0
+  },
+  "beat_sfx_fallback": {
+    "Hook": ["wind_gust_chill.wav", 0.08, 0.30, -0.20],
+    "Setup": ["wood_knock.wav", 0.24, 0.42, 0.30],
+    "Crossing": ["door_creak.wav", 0.18, 0.45, -0.35],
+    "Trigger": ["soil_drop_thud.wav", 0.52, 0.74, 0.15],
+    "Climax": ["heartbeat_dread.wav", 0.36, 0.70, 0.0],
+    "Flight": ["wet_footsteps.wav", 0.12, 0.50, -0.30],
+    "Twist": ["distant_gong.wav", 0.68, 0.64, 0.0]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "name": "hybrid-horror-pipeline",
-  "displayName": "Hybrid Horror Video Pipeline (Horror 1 + Horror 2)",
-  "version": "2.0.0",
+  "displayName": "Hybrid Horror Video Pipeline (Horror 1 + 2 + 3)",
+  "version": "3.0.0",
   "repository": "https://github.com/mehmetcihats/hybrid-horror-pipeline",
-  "description": "Automated vertical 9:16 horror storytelling pipeline with two skills: horror-1 (battle-tested 25-episode batch V1) and horror-2 (V2 upgrade with organic illustrated silhouettes, dynamic per-phrase ASS subtitles, cubic ease-out motion, and beat-synced horror SFX).",
+  "description": "Automated vertical 9:16 horror storytelling pipeline with three skills: horror-1 (battle-tested 25-episode batch V1), horror-2 (V2 with organic silhouettes, dynamic per-phrase ASS subtitles, cubic ease-out, and beat-synced SFX), and horror-3 (V3 director-grade modular style packs, word-triggered stereo EV foley, two literal silences, sidechain auto-ducking, two-pass -14 LUFS mastering, .srt export, and automated QC gate).",
   "suggestedPrompts": [
+    "Buat video horor vertikal V3 pakai skill horror-3 (style woodcut-noir / lantern-gothic / kelir-jawa / paper-shadowbox + -14 LUFS)",
     "Buat video horor vertikal V2 pakai skill horror-2 (siluet organik + subtitle per-frasa + SFX)",
-    "Batch render seri horor pakai skill horror-1 (10 stage 3D Blender + FFmpeg NVENC)",
-    "Ekstrak gambar siluet hitam-putih baru jadi PNG transparan untuk horror-2"
+    "Batch render seri horor pakai skill horror-1 (10 stage 3D Blender + FFmpeg NVENC)"
   ]
 }
